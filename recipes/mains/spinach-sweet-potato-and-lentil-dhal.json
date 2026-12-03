@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "spinach-sweet-potato-and-lentil-dhal",
+  "title": "Spinach, Sweet Potato and Lentil Dhal",
+  "category": "mains",
+  "source": {
+    "name": "BBC Good Food",
+    "url": "https://www.bbcgoodfood.com/recipes/spinach-sweet-potato-lentil-dhal"
+  },
+  "author": "Sophie Godwin",
+  "description": "A gently spiced one-pot vegan dhal of red lentils and sweet potato, finished with wilted spinach.",
+  "servings": 4,
+  "time": {
+    "prep": 10,
+    "cook": 35,
+    "total": 45
+  },
+  "tags": [
+    "lentils",
+    "sweet potato",
+    "vegan",
+    "one-pot"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 tbsp sesame oil",
+        "1 red onion, finely chopped",
+        "1 garlic clove, crushed",
+        "thumb-sized piece ginger, peeled and finely chopped",
+        "1 red chilli, finely chopped",
+        "1 1/2 tsp ground turmeric",
+        "1 1/2 tsp ground cumin",
+        "2 sweet potatoes (about 400g/14oz), cut into even chunks",
+        "250g red split lentils",
+        "600ml vegetable stock",
+        "80g bag of spinach",
+        "4 spring onions, sliced on the diagonal, to serve",
+        "1/2 small pack of Thai basil, leaves torn, to serve"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Warm the sesame oil in a wide pan that has a tight-fitting lid.",
+        "Cook the onion over low heat for about 10 minutes, stirring now and then, until soft.",
+        "Stir in the garlic, ginger and chilli for 1 minute, then add the turmeric and cumin and cook 1 minute more.",
+        "Raise the heat to medium, add the sweet potato and toss until every piece is coated in the spices.",
+        "Add the lentils and stock, season, and bring to a boil.",
+        "Lower the heat, cover and simmer 20 minutes, until the lentils are soft and the sweet potato just holds its shape.",
+        "Check the seasoning, then fold in the spinach until it wilts.",
+        "Serve topped with the spring onions and torn basil."
+      ]
+    }
+  ],
+  "notes": [
+    "Vegan and freezes well.",
+    "For lunches, cool completely, pack into airtight containers and keep in the fridge."
+  ],
+  "added": "2026-12-02"
+}
