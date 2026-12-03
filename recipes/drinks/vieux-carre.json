@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "vieux-carre",
+  "title": "Vieux Carre",
+  "category": "drinks",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/vieux-carre/"
+  },
+  "description": "A strong, stirred New Orleans classic from the Hotel Monteleone's Carousel Bar, splitting the base between rye and cognac with sweet vermouth and Benedictine.",
+  "yield": "1 cocktail",
+  "servings": 1,
+  "tags": [
+    "cocktail",
+    "rye",
+    "cognac",
+    "new orleans"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "3/4 ounce George Dickel rye whiskey",
+        "3/4 ounce cognac",
+        "3/4 ounce sweet vermouth",
+        "2 teaspoons Benedictine liqueur",
+        "4 dashes Dale DeGroff's pimento aromatic bitters",
+        "Garnish: maraschino cherry or lemon twist"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Fill a mixing glass with ice, then pour in the rye, cognac, vermouth, Benedictine and bitters.",
+        "Stir until the outside of the glass is very cold.",
+        "Strain into a cocktail glass, or into a rocks glass filled with fresh ice.",
+        "Finish with a cherry, a lemon twist, or both."
+      ]
+    }
+  ],
+  "added": "2026-12-02"
+}

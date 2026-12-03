@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "updated": "2026-12-02",
- "count": 2,
+ "count": 3,
  "categories": [
   {
    "id": "breakfast",
@@ -68,7 +68,17 @@
   {
    "id": "drinks",
    "name": "Drinks",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "vieux-carre",
+     "title": "Vieux Carre",
+     "path": "recipes/drinks/vieux-carre.json",
+     "minutes": null,
+     "yield": "1 cocktail",
+     "added": "2026-12-02",
+     "rev": "94af4152"
+    }
+   ]
   },
   {
    "id": "sauces",
