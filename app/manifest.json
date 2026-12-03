@@ -1,0 +1,10 @@
+{
+  "app_id": "recipebook",
+  "display_name": "Recipe Book",
+  "version": "0.1.0",
+  "author": "Josh",
+  "description": "Your recipes from the RecipeBook repo, sorted by type, saved for offline use, and read in pages: ingredients, then method.",
+  "entry": "index.lua",
+  "api": "2.18",
+  "permissions": ["net"]
+}

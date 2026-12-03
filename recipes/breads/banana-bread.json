@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "banana-bread",
+  "title": "Banana Bread",
+  "category": "breads",
+  "source": {
+    "name": "Spend With Pennies",
+    "url": "https://www.spendwithpennies.com/classic-banana-bread/"
+  },
+  "author": "Holly Nilsson",
+  "description": "A soft, moist loaf from very ripe bananas and pantry staples, with a little cinnamon.",
+  "yield": "1 loaf, 12 slices",
+  "servings": 12,
+  "time": {
+    "prep": 15,
+    "cook": 60,
+    "total": 75
+  },
+  "tags": [
+    "quick bread",
+    "bananas",
+    "loaf"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 1/3 cups mashed bananas, about 4 small bananas",
+        "2 cups all-purpose flour",
+        "1 teaspoon baking soda",
+        "1/2 teaspoon salt",
+        "1/2 teaspoon cinnamon",
+        "1/2 cup unsalted butter, softened, or vegetable oil",
+        "1/2 cup brown sugar",
+        "1/4 cup granulated sugar",
+        "2 large eggs, room temperature",
+        "1 teaspoon vanilla extract"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 350 F. Grease and flour a loaf pan, or line it with parchment.",
+        "Mash the bananas with a fork and measure out 1 1/3 cups.",
+        "In a small bowl, whisk together the flour, baking soda, salt and cinnamon.",
+        "In a large bowl, beat the butter with both sugars until light, then beat in the eggs, vanilla and bananas.",
+        "Stir the flour mixture into the banana mixture only until no dry flour remains.",
+        "Scrape the batter into the pan. Bake 45 to 60 minutes, until a toothpick in the center comes out clean.",
+        "Let it sit in the pan 5 minutes, then turn it out onto a rack to cool completely before slicing."
+      ]
+    }
+  ],
+  "notes": [
+    "No ripe bananas? Roast them in their peels at 350 F for about 15 minutes until black, then cool.",
+    "Spoon the flour into the cup instead of scooping, or the loaf turns heavy.",
+    "Start checking 10 minutes early. Keeps 4 days airtight, or up to 4 months frozen."
+  ],
+  "added": "2026-12-02"
+}

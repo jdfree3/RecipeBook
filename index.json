@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "updated": "2026-12-02",
+ "count": 1,
+ "categories": [
+  {
+   "id": "breakfast",
+   "name": "Breakfast",
+   "recipes": []
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "recipes": []
+  },
+  {
+   "id": "soups",
+   "name": "Soups and Stews",
+   "recipes": []
+  },
+  {
+   "id": "salads",
+   "name": "Salads",
+   "recipes": []
+  },
+  {
+   "id": "sides",
+   "name": "Sides",
+   "recipes": []
+  },
+  {
+   "id": "breads",
+   "name": "Breads",
+   "recipes": [
+    {
+     "id": "banana-bread",
+     "title": "Banana Bread",
+     "path": "recipes/breads/banana-bread.json",
+     "minutes": 75,
+     "yield": "1 loaf, 12 slices",
+     "rev": "d4527990"
+    }
+   ]
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "recipes": []
+  },
+  {
+   "id": "snacks",
+   "name": "Snacks and Starters",
+   "recipes": []
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "recipes": []
+  },
+  {
+   "id": "sauces",
+   "name": "Sauces and Basics",
+   "recipes": []
+  }
+ ]
+}

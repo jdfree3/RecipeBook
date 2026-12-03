@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "breakfast", "name": "Breakfast" },
+    { "id": "mains", "name": "Mains" },
+    { "id": "soups", "name": "Soups and Stews" },
+    { "id": "salads", "name": "Salads" },
+    { "id": "sides", "name": "Sides" },
+    { "id": "breads", "name": "Breads" },
+    { "id": "desserts", "name": "Desserts" },
+    { "id": "snacks", "name": "Snacks and Starters" },
+    { "id": "drinks", "name": "Drinks" },
+    { "id": "sauces", "name": "Sauces and Basics" }
+  ]
+}
