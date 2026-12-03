@@ -2,13 +2,13 @@
   "categories": [
     { "id": "breakfast", "name": "Breakfast" },
     { "id": "mains", "name": "Mains" },
-    { "id": "soups", "name": "Soups and Stews" },
+    { "id": "soups", "name": "Soups and Stews", "short": "Soups" },
     { "id": "salads", "name": "Salads" },
     { "id": "sides", "name": "Sides" },
     { "id": "breads", "name": "Breads" },
     { "id": "desserts", "name": "Desserts" },
-    { "id": "snacks", "name": "Snacks and Starters" },
+    { "id": "snacks", "name": "Snacks and Starters", "short": "Snacks" },
     { "id": "drinks", "name": "Drinks" },
-    { "id": "sauces", "name": "Sauces and Basics" }
+    { "id": "sauces", "name": "Sauces and Basics", "short": "Sauces" }
   ]
 }

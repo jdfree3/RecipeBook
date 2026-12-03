@@ -17,7 +17,8 @@ app/                             source of the X4 Pro app
 
 Types: Breakfast, Mains, Soups and Stews, Salads, Sides, Breads, Desserts, Snacks and Starters,
 Drinks, Sauces and Basics. Add or rename one in `categories.json` (an `id` of lower-case words
-joined by hyphens, and a display `name`).
+joined by hyphens, a display `name`, and an optional `short` name for the app's home tiles,
+which hold about 12 letters).
 
 ## Recipe format
 
@@ -68,6 +69,9 @@ python3 tools/recipe.py all            # fix, check and index everything
 
 `app/` holds the Recipe Book app: `main.lua` is the source, `index.lua` the bundled file that is
 packed (with the touch-licorice-apps toolkit's `xtpack.py`) into `recipebook.xtapp`. It reads
-`index.json` and the recipe files from this repo's `main` branch, saves them for offline use, and
-fetches a recipe again when its `rev` in the index changes. Tap Refresh to pick up new recipes;
+`index.json`, the recipe files and the pictures in `app/art/` from this repo's `main` branch, saves
+them for offline use, and fetches a recipe again when its `rev` in the index changes. The pictures
+are black and white JPEGs at the exact size they are drawn (the device does not scale them); after
+changing one, bump `ART_V` in `main.lua` so devices fetch it again. Star ratings are kept on the
+device itself. Tap Refresh to pick up new recipes;
 GitHub can take a few minutes to serve a fresh push.

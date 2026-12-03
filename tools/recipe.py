@@ -193,13 +193,18 @@ def build_index():
             'id': r['id'], 'title': r['title'],
             'path': os.path.relpath(p, ROOT).replace(os.sep, '/'),
             'minutes': mins, 'yield': r.get('yield') or (f"Serves {r['servings']}" if r.get('servings') else ''),
+            'added': r.get('added', ''),
             'rev': hashlib.sha1(raw).hexdigest()[:8],
         })
         total += 1
     out = {'schema': SCHEMA, 'updated': datetime.date.today().isoformat(), 'count': total, 'categories': []}
     for c in cats:
         rs = sorted(by[c['id']], key=lambda x: x['title'].lower())
-        out['categories'].append({'id': c['id'], 'name': c['name'], 'recipes': rs})
+        entry = {'id': c['id'], 'name': c['name']}
+        if c.get('short'):
+            entry['short'] = c['short']
+        entry['recipes'] = rs
+        out['categories'].append(entry)
     with open(os.path.join(ROOT, 'index.json'), 'w', encoding='ascii') as f:
         json.dump(out, f, indent=1, ensure_ascii=True)
         f.write('\n')
