@@ -67,11 +67,21 @@ python3 tools/recipe.py all            # fix, check and index everything
 
 ## The X4 Pro app
 
-`app/` holds the Recipe Book app: `main.lua` is the source, `index.lua` the bundled file that is
-packed (with the touch-licorice-apps toolkit's `xtpack.py`) into `recipebook.xtapp`. It reads
+`app/` holds the Recipe Book app in the standard XteinkStuff project layout: `app/src/main.lua`
+is the source, with `manifest.json` and `icon.png` beside it. `recipebook.xtapp` in the repo root
+is the latest package; install that file as is. To rebuild it, with
+[jdfree3/XteinkStuff](https://github.com/jdfree3/XteinkStuff) cloned next to this repo:
+
+```
+python3 ../XteinkStuff/tools/build_app.py .   # bundles, checks against Lua 5.5, writes recipebook.xtapp
+```
+
+Bump `version` in `app/manifest.json` before building a package to hand over.
+
+The app reads
 `index.json`, the recipe files and the pictures in `app/art/` from this repo's `main` branch, saves
 them for offline use, and fetches a recipe again when its `rev` in the index changes. The pictures
 are black and white JPEGs at the exact size they are drawn (the device does not scale them); after
-changing one, bump `ART_V` in `main.lua` so devices fetch it again. Star ratings are kept on the
+changing one, bump `ART_V` in `app/src/main.lua` so devices fetch it again. Star ratings are kept on the
 device itself. Tap Refresh to pick up new recipes;
 GitHub can take a few minutes to serve a fresh push.
