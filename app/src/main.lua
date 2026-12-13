@@ -664,6 +664,7 @@ local function go(screen)
   local keep = {}
   for k in pairs(NEEDS[screen] or {}) do keep[k] = true end
   if screen == 'list' and S.list and S.list.icon then keep[S.list.icon] = true end
+  if screen == 'recipe' then for _k, t in ipairs(S.tabs) do if t.cat then keep['icon_' .. t.cat] = true end end end
   release_except(keep)
   refresh(true)
 end
@@ -689,6 +690,12 @@ end
 
 -- show a recipe: switches to its tab if it is already open, else opens a new tab
 -- (the least recently used tab makes room when 3 are open)
+local function cat_of(id)
+  for _k, c in ipairs((S.index and S.index.categories) or {}) do
+    for _j, e in ipairs(c.recipes or {}) do if e.id == id then return c.id end end
+  end
+end
+
 local function open_recipe(e)
   save_tab()
   local _i, t = find_tab(e.id)
@@ -698,7 +705,7 @@ local function open_recipe(e)
       for i, x in ipairs(S.tabs) do if (x.used or 0) < (S.tabs[oldest].used or 0) then oldest = i end end
       table.remove(S.tabs, oldest)
     end
-    t = { entry = e, pg = 1 }
+    t = { entry = e, pg = 1, cat = cat_of(e.id) }
     S.tabs[#S.tabs + 1] = t
   end
   S.useq = S.useq + 1
@@ -864,37 +871,24 @@ end
 ------------------------------------------------------------------ drawing: recipe
 
 local function recipe_buttons() return { 'Ingredients', 'Method' } end
-local TAB_X, TAB_GAP = BACK.x + BACK.w + 10, 6
+-- top row: Back, Ingredients, Method and the page count. Tabs run along the bottom.
+local BTN_W = { 152, 112, 72 }
+local function button_rect(k, _n)
+  local x = BACK.x + BACK.w + 8
+  for i = 1, k - 1 do x = x + BTN_W[i] + 8 end
+  return x, BACK.y, BTN_W[k], BACK.h
+end
+local TAB_GAP = 6
 local function tab_rect(i)
-  local n = math.max(1, #S.tabs)
-  local w = (W - 14 - TAB_X - (MAX_TABS - 1) * TAB_GAP) // MAX_TABS
-  return { x = TAB_X + (i - 1) * (w + TAB_GAP), y = BACK.y, w = w, h = BACK.h }
+  local n = math.max(2, math.min(MAX_TABS, #S.tabs))
+  local w = (W - 32 - (n - 1) * TAB_GAP) // n
+  return { x = 16 + (i - 1) * (w + TAB_GAP), y = BTN_Y, w = w, h = BTN_H }
 end
 local function close_rect(r) return { x = r.x + r.w - 40, y = r.y, w = 40, h = r.h } end
-local BTN_W = { 176, 140, 100 }   -- Ingredients, Method, then the "1 of 5" label
-local function button_rect(k, _n)
-  local x = 16
-  for i = 1, k - 1 do x = x + BTN_W[i] + 10 end
-  return x, BTN_Y, BTN_W[k], BTN_H
-end
 
 local function draw_recipe(gg)
   local np = S.L and #S.L.pages or 1
   pill(gg, BACK.x, BACK.y, BACK.w, BACK.h, 'Back', 3)
-  for i, t in ipairs(S.tabs) do
-    local r = tab_rect(i)
-    local active = S.entry and S.entry.id == t.entry.id
-    rrect(gg, r.x, r.y, r.w, r.h, r.h // 2, active and 3 or 1, true)
-    local room = r.w - (active and 52 or 24)
-    local title = t.entry.title or '?'
-    if tw('small', title) > room then title = title:match('%S+') or title end
-    text(gg, r.x + 14, r.y + (r.h - 20) // 2 - 1, fit(title, 'small', room), 'small')
-    if active then
-      local cx, cy = r.x + r.w - 24, r.y + r.h // 2
-      gg:line(cx - 7, cy - 7, cx + 7, cy + 7, { line_width = 3 })
-      gg:line(cx - 7, cy + 7, cx + 7, cy - 7, { line_width = 3 })
-    end
-  end
   double_rule(gg, 62)
   if not S.L then
     local y = PAGE_TOP + 20
@@ -940,7 +934,23 @@ local function draw_recipe(gg)
   if S.L then
     local x, y, bw, bh = button_rect(3, 3)
     local s = S.pg .. ' of ' .. np
-    text(gg, x + (bw - tw('medium', s)) // 2, y + (bh - 24) // 2 - 1, s, 'medium')
+    text(gg, x + (bw - tw('small', s)) // 2, y + (bh - 20) // 2 - 1, s, 'small')
+  end
+  for i, t in ipairs(S.tabs) do
+    local r = tab_rect(i)
+    local active = S.entry and S.entry.id == t.entry.id
+    rrect(gg, r.x, r.y, r.w, r.h, 18, active and 3 or 1, true)
+    local tx = r.x + 14
+    if t.cat and draw_art(gg, 'icon_' .. t.cat, r.x + 10, r.y + (r.h - 40) // 2) then tx = r.x + 58 end
+    local room = r.x + r.w - tx - (active and 38 or 12)
+    local title = t.entry.title or '?'
+    if tw('small', title) > room then title = title:match('%S+') or title end
+    text(gg, tx, r.y + (r.h - 20) // 2 - 1, fit(title, 'small', room), 'small')
+    if active then
+      local cx, cy = r.x + r.w - 24, r.y + r.h // 2
+      gg:line(cx - 7, cy - 7, cx + 7, cy + 7, { line_width = 3 })
+      gg:line(cx - 7, cy + 7, cx + 7, cy - 7, { line_width = 3 })
+    end
   end
 end
 
@@ -1093,7 +1103,7 @@ local function tap(x, y)
         return
       end
     end
-    if y > 72 and y < BTN_Y then
+    if y > 72 and y < BTN_Y - 4 then
       if x > W * 2 // 3 then turn(1) elseif x < W // 3 then turn(-1) end
     end
   end

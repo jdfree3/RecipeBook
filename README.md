@@ -85,7 +85,7 @@ are black and white JPEGs at the exact size they are drawn (the device does not 
 changing one, bump `ART_V` in `app/src/main.lua` so devices fetch it again. Star ratings are kept on the
 device itself, and so are personal notes (up to 12 short lines per recipe, typed with the on-screen
 keyboard from the My notes block on a recipe's first page) and each type's own sort order (the Sort
-button on its list; the menu's choice is the default). Uninstalling the app deletes them. Up to 3 recipes stay open as tabs along the top of the recipe screen (tap a tab to switch, the X on the
-active tab closes it; tabs reset when the app is closed), and Back is the same pill at the top left of every
+button on its list; the menu's choice is the default). Uninstalling the app deletes them. Up to 3 recipes stay open as tabs along the bottom of the recipe screen, each with its type icon (tap a tab to switch, the X on the
+active tab closes it; tabs reset when the app is closed), and Back (with Ingredients and Method beside it on recipes) is at the top left of every
 screen. Tap Refresh to pick up new recipes;
 GitHub can take a few minutes to serve a fresh push.
