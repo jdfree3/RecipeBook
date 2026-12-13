@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "updated": "2026-12-13",
- "count": 5,
+ "count": 4,
  "categories": [
   {
    "id": "breakfast",
@@ -27,17 +27,7 @@
    "id": "soups",
    "name": "Soups and Stews",
    "short": "Soups",
-   "recipes": [
-    {
-     "id": "dairy-free-creamy-vegetable-soup",
-     "title": "Dairy-Free Creamy Vegetable Soup",
-     "path": "recipes/soups/dairy-free-creamy-vegetable-soup.json",
-     "minutes": 35,
-     "yield": "7 cups",
-     "added": "2026-12-13",
-     "rev": "fab9f4a1"
-    }
-   ]
+   "recipes": []
   },
   {
    "id": "salads",

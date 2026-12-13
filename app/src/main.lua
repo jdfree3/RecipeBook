@@ -265,6 +265,7 @@ end
 
 ------------------------------------------------------------------ settings and ratings (this device only)
 
+local load_sorts
 local function load_prefs()
   S.ratings = {}
   for id, v in (sread('ratings.txt') or ''):gmatch('([%w%-]+)=(%d)') do
@@ -276,7 +277,7 @@ local function load_prefs()
   if k.sort == 'az' or k.sort == 'rating' or k.sort == 'newest' then S.sort = k.sort end
   S.checked = k.checked ~= '' and k.checked or nil
 end
-local function load_sorts()
+function load_sorts()
   S.sorts = {}
   for id, v in (sread('sorts.txt') or ''):gmatch('([%w%-]+)=(%a+)') do
     if v == 'az' or v == 'rating' or v == 'newest' then S.sorts[id] = v end
@@ -752,7 +753,7 @@ local function draw_menu(gg)
     y = y + r.h
     dots(gg, 16, y - 3)
   end
-  text(gg, MX, H - 48, 'Ratings, notes and sorting are kept on this device.', 'small')
+  text(gg, MX, H - 48, 'Ratings and notes stay on this device.', 'small')
 end
 
 ------------------------------------------------------------------ drawing: lists
@@ -1019,13 +1020,15 @@ function on_input(_c, ev)
 end
 
 function on_load(_c)
-  local ok, e = pcall(function()
-    load_prefs()
+  local ok, e = pcall(load_prefs)
+  if not ok then ERR = tostring(e) end
+  ok, e = pcall(function()
     local cached = sread('index.json')
     local t = cached and decode(cached) or nil
     if t and type(t.categories) == 'table' then S.index = t end
-    fetch_index()
   end)
+  if not ok then ERR = tostring(e) end
+  ok, e = pcall(fetch_index)   -- always runs, even if reading the saved prefs or book failed
   if not ok then ERR = tostring(e) end
 end
 function on_leave() pcall(function() ctx.net:keep_wifi(1) end) end
