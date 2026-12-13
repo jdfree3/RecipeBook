@@ -9,7 +9,9 @@
 -- Look: a cottage kitchen drawing across the top of home, the recipe types as notebook pages
 -- (filled types first, sheets stacked behind them; empty ones dotted, "None yet!"), a menu with
 -- top rated, recently added, sorting, refresh and offline status, and star ratings out of 5
--- kept on this device (ratings.txt): tap a star to rate, tap it again to clear.
+-- kept on this device (ratings.txt): tap a star to rate, tap it again to clear. Each recipe also has
+-- personal notes (one short line each, typed on the device, kept in n_<id>.txt), and each type's list
+-- has its own sort button (sorts.txt), falling back to the sort chosen in the menu.
 --
 -- The art is plain black and white JPEGs drawn at their own size (the host does not scale on
 -- decode); page tiles, icons and the dotted rule are pictures too, so a screen stays well under
@@ -18,7 +20,7 @@
 local W, H = kit.W, kit.H
 local MX = 20
 local BASE = 'https://raw.githubusercontent.com/jdfree3/recipebook/main/'
-local UA = 'RecipeBook/0.2'
+local UA = 'RecipeBook/0.3'
 local LH = { small = 24, medium = 30, large = 36 }      -- line steps: font height plus leading
 local BTN_Y, BTN_H = 726, 60
 local PAGE_TOP, PAGE_BOTTOM = 62, 712
@@ -49,7 +51,9 @@ local S = {
   turns = 0,
   want = nil,           -- id of the recipe being waited for
   ratings = {},         -- recipe id -> 1..5
-  sort = 'rating',      -- 'az', 'rating', 'newest'
+  sort = 'rating',      -- default sort: 'az', 'rating', 'newest'
+  sorts = {},           -- type id -> its own sort
+  notes = {},           -- recipe id -> list of note lines (loaded when a recipe opens)
   checked = nil,        -- time of the last good index fetch, "8:12 pm"
   hits = {},            -- star tap targets drawn on this screen { x, y, w, h, id, n }
 }
@@ -267,9 +271,39 @@ local function load_prefs()
     local n = tonumber(v)
     if n and n >= 1 and n <= 5 then S.ratings[id] = n end
   end
+  load_sorts()
   local k = kit.kv(sread('prefs.txt'))
   if k.sort == 'az' or k.sort == 'rating' or k.sort == 'newest' then S.sort = k.sort end
   S.checked = k.checked ~= '' and k.checked or nil
+end
+local function load_sorts()
+  S.sorts = {}
+  for id, v in (sread('sorts.txt') or ''):gmatch('([%w%-]+)=(%a+)') do
+    if v == 'az' or v == 'rating' or v == 'newest' then S.sorts[id] = v end
+  end
+end
+local function save_sorts()
+  local t = {}
+  for id, v in pairs(S.sorts) do t[#t + 1] = id .. '=' .. v end
+  table.sort(t)
+  swrite('sorts.txt', table.concat(t, '\n'))
+end
+local MAX_NOTES, NOTE_BYTES = 12, 256
+local function f_notes(id) return 'n_' .. safe(id) .. '.txt' end
+local function get_notes(id)
+  if S.notes[id] then return S.notes[id] end
+  local out = {}
+  for raw in ((sread(f_notes(id)) or '') .. '\n'):gmatch('([^\n]*)\n') do
+    local line = trim(raw)
+    if line ~= '' then out[#out + 1] = line end
+  end
+  S.notes[id] = out
+  return out
+end
+local function put_notes(id, list)
+  S.notes[id] = list
+  if #list == 0 then pcall(function() ctx.storage:remove(f_notes(id)) end)
+  else swrite(f_notes(id), table.concat(list, '\n')) end
 end
 local function save_ratings()
   local t = {}
@@ -416,6 +450,21 @@ local function layout(r, entry)
     for _k, l in ipairs(wrap(r.description, 'medium', TW)) do add('text', l, 'medium', LH.medium) end
   end
 
+  do   -- my notes: typed on the device, one short line each
+    local id = entry and entry.id
+    local mine = id and get_notes(id) or {}
+    add('gap', nil, nil, 10)
+    add('head', 'My notes', 'large', LH.large + 14, { keep = 1 })
+    for n, note in ipairs(mine) do
+      for k, l in ipairs(wrap(note, 'medium', TW - 38)) do
+        add('note', l, 'medium', LH.medium, { lead = k == 1 and (n .. '.') or nil, idx = n })
+      end
+      add('gap', nil, nil, 8)
+    end
+    if #mine == 0 then add('text', 'Nothing yet.', 'small', LH.small) end
+    if #mine < MAX_NOTES then add('addnote', nil, nil, 54) end
+  end
+
   local function section(title, groups, numbered, name)
     add('gap', nil, nil, 16)
     local head = add('head', title, 'large', LH.large + 14, { keep = 2 })
@@ -522,17 +571,18 @@ end
 
 ------------------------------------------------------------------ lists
 
-local function sorted(rs)
+local function sorted(rs, mode)
+  mode = mode or S.sort
   local out = {}
   for _k, e in ipairs(rs or {}) do out[#out + 1] = e end
   local function by_title(a, b) return tostring(a.title):lower() < tostring(b.title):lower() end
-  if S.sort == 'rating' then
+  if mode == 'rating' then
     table.sort(out, function(a, b)
       local ra, rb = S.ratings[a.id] or 0, S.ratings[b.id] or 0
       if ra ~= rb then return ra > rb end
       return by_title(a, b)
     end)
-  elseif S.sort == 'newest' then
+  elseif mode == 'newest' then
     table.sort(out, function(a, b)
       local da, db = tostring(a.added or ''), tostring(b.added or '')
       if da ~= db then return da > db end
@@ -542,18 +592,20 @@ local function sorted(rs)
   return out
 end
 
-local SORT_LABEL = { az = 'Sorted A to Z', rating = 'Sorted by rating', newest = 'Newest first' }
+local SORT_LABEL = { az = 'A to Z', rating = 'Rating', newest = 'Newest' }
+local SORT_NEXT = { az = 'rating', rating = 'newest', newest = 'az' }
+local function sort_of(id) return S.sorts[id] or S.sort end
 local function make_list(kind, c)
   if kind == 'cat' then
-    return { kind = 'cat', id = c.id, name = c.name, icon = 'icon_' .. c.id, recipes = sorted(c.recipes), note = SORT_LABEL[S.sort] }
+    return { kind = 'cat', id = c.id, name = c.name, icon = 'icon_' .. c.id, recipes = sorted(c.recipes, sort_of(c.id)), sortable = true }
   elseif kind == 'top' then
     local rs = {}
     for _k, e in ipairs(all_entries()) do if (S.ratings[e.id] or 0) >= 4 then rs[#rs + 1] = e end end
-    local save = S.sort; S.sort = 'rating'; rs = sorted(rs); S.sort = save
+    rs = sorted(rs, 'rating')
     return { kind = 'top', name = 'Top rated', icon = 'icon_star', recipes = rs, note = '4 stars and up',
              empty = 'Nothing rated 4 stars or more yet. Rate a recipe on its first or last page.' }
   else
-    local save = S.sort; S.sort = 'newest'; local rs = sorted(all_entries()); S.sort = save
+    local rs = sorted(all_entries(), 'newest')
     while #rs > 30 do table.remove(rs) end
     return { kind = 'recent', name = 'Recently added', icon = 'icon_clock', recipes = rs, note = 'Newest first' }
   end
@@ -668,7 +720,7 @@ local function menu_rows()
   return {
     { key = 'top', icon = 'icon_star', label = 'Top rated', sub = '4 stars and up, every type', h = 74 },
     { key = 'recent', icon = 'icon_clock', label = 'Recently added', sub = 'Newest first', h = 74 },
-    { key = 'sort', icon = 'icon_sort', label = 'Sort lists by', h = 112 },
+    { key = 'sort', icon = 'icon_sort', label = 'Sort lists by (default)', h = 112 },
     { key = 'refresh', icon = 'icon_refresh', label = 'Refresh recipes', sub = S.status or (S.checked and ('Last checked ' .. S.checked) or 'Check GitHub for new recipes'), h = 74 },
     { key = 'saved', icon = 'icon_offline', label = 'Saved for offline', sub = (all > 0 and n == all) and ('All ' .. all .. (all == 1 and ' recipe' or ' recipes') .. ' saved') or (n .. ' of ' .. all .. ' saved'), h = 74 },
   }
@@ -700,7 +752,7 @@ local function draw_menu(gg)
     y = y + r.h
     dots(gg, 16, y - 3)
   end
-  text(gg, MX, H - 48, 'Ratings are kept on this device.', 'small')
+  text(gg, MX, H - 48, 'Ratings, notes and sorting are kept on this device.', 'small')
 end
 
 ------------------------------------------------------------------ drawing: lists
@@ -710,6 +762,11 @@ local function list_pages()
   local per = (H - 10 - LIST_Y) // ROW_H
   local n = #((S.list and S.list.recipes) or {})
   return math.max(1, (n + per - 1) // per), per
+end
+
+local function list_sort_rect()
+  local w = tw('small', 'Sort: Newest') + 40
+  return { x = W - 20 - w, y = 82, w = w, h = 32 }
 end
 
 local function draw_list(gg)
@@ -722,7 +779,10 @@ local function draw_list(gg)
   local np, per = list_pages()
   local n = #L.recipes
   text(gg, 24, 88, n .. (n == 1 and ' recipe' or ' recipes') .. (np > 1 and ('  (' .. S.lpage .. ' of ' .. np .. ')') or ''), 'small')
-  if L.note then text_right(gg, W - 24, 88, L.note, 'small') end
+  if L.sortable then
+    local r = list_sort_rect()
+    pill(gg, r.x, r.y, r.w, r.h, 'Sort: ' .. SORT_LABEL[sort_of(L.id)], 3, 'small')
+  elseif L.note then text_right(gg, W - 24, 88, L.note, 'small') end
   local y = LIST_Y
   if n == 0 then
     for _k, l in ipairs(wrap(L.empty or 'No recipes here yet.', 'medium', W - 2 * MX)) do text(gg, MX, y + 10, l, 'medium'); y = y + LH.medium end
@@ -738,6 +798,7 @@ local function draw_list(gg)
     if r then x = x + stars(gg, 24, y + 48, 20, 4, r) + 14
     else text(gg, 24, y + 46, 'Not rated yet', 'small'); x = x + tw('small', 'Not rated yet') + 14 end
     local meta = minutes(e.minutes) or ''
+    if #get_notes(e.id) > 0 then meta = (meta ~= '' and (meta .. '  |  ') or '') .. 'Has notes' end
     if meta ~= '' then text(gg, x, y + 46, meta, 'small') end
     dots(gg, 16, y + ROW_H - 4)
     y = y + ROW_H
@@ -775,6 +836,13 @@ local function draw_recipe(gg)
         if it.bullet then gg:circle(MX + 4, y + 13, 4, { fill = true }) end
         if it.lead then text(gg, MX, y, it.lead, it.font) end
         text(gg, MX + it.indent, y, it.text, it.font)
+      elseif it.kind == 'note' then
+        if it.lead then text(gg, MX, y, it.lead, it.font) end
+        text(gg, MX + 38, y, it.text, it.font)
+        S.hits[#S.hits + 1] = { x = MX, y = y - 2, w = W - 2 * MX, h = it.h + 4, act = 'note', id = id, idx = it.idx }
+      elseif it.kind == 'addnote' then
+        pill(gg, MX, y + 4, 190, 46, 'Add a note', 3)
+        S.hits[#S.hits + 1] = { x = MX, y = y + 4, w = 190, h = 46, act = 'note', id = id, idx = nil }
       elseif it.kind == 'rating' then
         double_box(gg, MX, y + 8, W - 2 * MX, 62, 14)
         text(gg, MX + 18, y + 28, 'Your rating', 'small')
@@ -838,9 +906,38 @@ local function turn(d)
   end
 end
 
+-- add (idx nil) or edit a note with the on-screen keyboard; an empty result deletes the note
+local function edit_note(id, idx)
+  local list = {}
+  for _k, n in ipairs(get_notes(id)) do list[#list + 1] = n end
+  local start = idx and list[idx] or ''
+  local entry, rec = S.entry, S.rec
+  local ok = pcall(function()
+    ctx.input:text({ title = idx and 'Edit note' or 'New note', text = start, max_bytes = NOTE_BYTES }, function(_c, v)
+      local ok2, e = pcall(function()
+        local t = trim(tostring(v or ''):gsub('[\r\n]+', ' '))
+        if idx then
+          if t == '' then table.remove(list, idx) else list[idx] = t end
+        elseif t ~= '' and #list < MAX_NOTES then list[#list + 1] = t end
+        put_notes(id, list)
+        if S.entry == entry and rec then
+          S.L = layout(rec, entry)
+          if S.pg > #S.L.pages then S.pg = #S.L.pages end
+        end
+      end)
+      if not ok2 then ERR = tostring(e) end
+      refresh(true)
+    end)
+  end)
+  if not ok then ERR = 'keyboard not available' end
+end
+
 local function tap(x, y)
   for _k, h in ipairs(S.hits) do
-    if in_rect(x, y, h) then rate(h.id, h.n); refresh(); return end
+    if in_rect(x, y, h) then
+      if h.act == 'note' then edit_note(h.id, h.idx) else rate(h.id, h.n); refresh() end
+      return
+    end
   end
   if S.screen == 'home' then
     if in_rect(x, y, MENU_BTN) then go('menu'); return end
@@ -872,6 +969,11 @@ local function tap(x, y)
   elseif S.screen == 'list' then
     if in_rect(x, y, { x = BACK.x, y = 16, w = BACK.w, h = BACK.h }) then go_back(); return end
     local _np, per = list_pages()
+    if S.list.sortable and in_rect(x, y, list_sort_rect()) then
+      S.sorts[S.list.id] = SORT_NEXT[sort_of(S.list.id)] or 'az'
+      save_sorts(); S.lpage = 1; refresh_list(); refresh(true)
+      return
+    end
     if y >= LIST_Y then
       local k = (y - LIST_Y) // ROW_H + 1
       local e = k <= per and S.list.recipes[(S.lpage - 1) * per + k] or nil
@@ -931,5 +1033,5 @@ function on_leave() pcall(function() ctx.net:keep_wifi(1) end) end
 if rawget(_G, '__TEST') then
   __TEST.api = { S = function() return S end, layout = layout, open_recipe = open_recipe, fetch_index = fetch_index,
                  button_rect = button_rect, net = function() return net end, tile_xy = tile_xy, menu_rows = menu_rows,
-                 sort_pill_rects = sort_pill_rects, MENU_BTN = MENU_BTN }
+                 sort_pill_rects = sort_pill_rects, MENU_BTN = MENU_BTN, list_sort_rect = list_sort_rect, get_notes = get_notes }
 end

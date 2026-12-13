@@ -83,5 +83,7 @@ The app reads
 them for offline use, and fetches a recipe again when its `rev` in the index changes. The pictures
 are black and white JPEGs at the exact size they are drawn (the device does not scale them); after
 changing one, bump `ART_V` in `app/src/main.lua` so devices fetch it again. Star ratings are kept on the
-device itself. Tap Refresh to pick up new recipes;
+device itself, and so are personal notes (up to 12 short lines per recipe, typed with the on-screen
+keyboard from the My notes block on a recipe's first page) and each type's own sort order (the Sort
+button on its list; the menu's choice is the default). Uninstalling the app deletes them. Tap Refresh to pick up new recipes;
 GitHub can take a few minutes to serve a fresh push.
