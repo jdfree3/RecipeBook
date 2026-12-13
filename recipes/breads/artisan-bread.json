@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "artisan-bread",
+  "title": "Artisan Bread",
+  "category": "breads",
+  "source": {
+    "name": "I Heart Naptime",
+    "url": "https://www.iheartnaptime.net/artisan-bread/"
+  },
+  "author": "Jamielyn Nye",
+  "description": "A no-knead, one-bowl loaf made from flour, yeast and salt (plus water) with a crisp golden crust and a chewy middle.",
+  "yield": "1 round loaf",
+  "servings": 12,
+  "time": {
+    "prep": 5,
+    "cook": 25,
+    "total": 150
+  },
+  "tags": [
+    "no-knead",
+    "yeast bread",
+    "beginner"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "3 cups (395 grams) all-purpose flour, or bread flour",
+        "1/2 tablespoon kosher salt",
+        "1/4 ounce instant or active dry yeast packet, or 2 1/4 teaspoons",
+        "1 1/2 cups warm water, 105 F"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Put the flour, salt and yeast in a large bowl and pour the warm water over the top. Mix with a dough whisk, spatula, spoon or your hands until no dry flour remains. The dough should stay wet and sticky; add a little more flour only if it is too sticky to handle.",
+        "Cover the bowl with a towel, or plastic wrap sprayed with nonstick spray. Let the dough rise on the counter 2 to 10 hours, until doubled. It can go overnight, and a longer rise gives more flavor.",
+        "Wet or flour your hands and turn the dough onto a lightly floured surface. Do not punch it down, knead it or roll it. Pull the edges up and fold them into the middle to make a round loaf, or split the dough in half for 2 smaller loaves and tuck the ends under.",
+        "Set the dough on a sheet of parchment paper, dust the top with flour and cut 1 to 4 slashes across it with a bread knife. Let it rest 20 to 30 minutes.",
+        "While it rests, heat the oven to 450 F with a baking stone, pizza stone, Dutch oven or cast iron skillet inside, so the bread bakes on a hot surface.",
+        "Slide the dough, parchment and all, onto the hot surface. For a crustier loaf, set a small pan with 1 cup of hot water or 5 ice cubes on the oven floor and close the door to trap the steam.",
+        "Bake 25 to 30 minutes, until deep golden brown.",
+        "Cool on a rack at least 30 minutes before slicing."
+      ]
+    }
+  ],
+  "notes": [
+    "Dough can rest in the fridge, covered, up to 1 week. If it is too sticky to shape, chill it 30 minutes first.",
+    "Spoon and level the flour or weigh it. Too much flour makes the bread dense.",
+    "Store in a paper bag on the counter up to 3 days, or freeze up to 3 months.",
+    "A baked loaf is done at about 200 F in the center."
+  ],
+  "added": "2026-12-13"
+}

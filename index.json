@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-02",
- "count": 3,
+ "updated": "2026-12-13",
+ "count": 5,
  "categories": [
   {
    "id": "breakfast",
@@ -27,7 +27,17 @@
    "id": "soups",
    "name": "Soups and Stews",
    "short": "Soups",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "dairy-free-creamy-vegetable-soup",
+     "title": "Dairy-Free Creamy Vegetable Soup",
+     "path": "recipes/soups/dairy-free-creamy-vegetable-soup.json",
+     "minutes": 35,
+     "yield": "7 cups",
+     "added": "2026-12-13",
+     "rev": "fab9f4a1"
+    }
+   ]
   },
   {
    "id": "salads",
@@ -43,6 +53,15 @@
    "id": "breads",
    "name": "Breads",
    "recipes": [
+    {
+     "id": "artisan-bread",
+     "title": "Artisan Bread",
+     "path": "recipes/breads/artisan-bread.json",
+     "minutes": 150,
+     "yield": "1 round loaf",
+     "added": "2026-12-13",
+     "rev": "7ea93df3"
+    },
     {
      "id": "banana-bread",
      "title": "Banana Bread",
