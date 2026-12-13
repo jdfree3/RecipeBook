@@ -11,7 +11,8 @@
 -- top rated, recently added, sorting, refresh and offline status, and star ratings out of 5
 -- kept on this device (ratings.txt): tap a star to rate, tap it again to clear. Each recipe also has
 -- personal notes (one short line each, typed on the device, kept in n_<id>.txt), and each type's list
--- has its own sort button (sorts.txt), falling back to the sort chosen in the menu.
+-- has its own sort button (sorts.txt), falling back to the sort chosen in the menu. Up to 3 recipes
+-- stay open as tabs along the top of the recipe screen; Back is always the same pill at the top left.
 --
 -- The art is plain black and white JPEGs drawn at their own size (the host does not scale on
 -- decode); page tiles, icons and the dotted rule are pictures too, so a screen stays well under
@@ -20,10 +21,10 @@
 local W, H = kit.W, kit.H
 local MX = 20
 local BASE = 'https://raw.githubusercontent.com/jdfree3/recipebook/main/'
-local UA = 'RecipeBook/0.3'
+local UA = 'RecipeBook/0.4'
 local LH = { small = 24, medium = 30, large = 36 }      -- line steps: font height plus leading
 local BTN_Y, BTN_H = 726, 60
-local PAGE_TOP, PAGE_BOTTOM = 62, 712
+local PAGE_TOP, PAGE_BOTTOM = 78, 712
 local FULL_EVERY = 6
 local MONTHS = { 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec' }
 local ART = {   -- name -> width, height (the JPEG's own size)
@@ -54,6 +55,9 @@ local S = {
   sort = 'rating',      -- default sort: 'az', 'rating', 'newest'
   sorts = {},           -- type id -> its own sort
   notes = {},           -- recipe id -> list of note lines (loaded when a recipe opens)
+  tabs = {},            -- open recipes: { entry, rec, L, pg, status, used }; S.entry/rec/L/pg/rstatus mirror the active one
+  rstatus = nil,        -- loading message of the active recipe
+  useq = 0,
   checked = nil,        -- time of the last good index fetch, "8:12 pm"
   hits = {},            -- star tap targets drawn on this screen { x, y, w, h, id, n }
 }
@@ -525,6 +529,22 @@ end
 
 ------------------------------------------------------------------ data flow
 
+local MAX_TABS = 3
+local function find_tab(id)
+  for i, t in ipairs(S.tabs) do if t.entry.id == id then return i, t end end
+end
+local function sync_active(t)
+  if S.entry and S.entry.id == t.entry.id then S.rec, S.L, S.rstatus = t.rec, t.L, t.status end
+end
+local function save_tab()
+  if not S.entry then return end
+  local _i, t = find_tab(S.entry.id)
+  if t then t.pg, t.rec, t.L, t.status = S.pg, S.rec, S.L, S.rstatus end
+end
+local function load_tab(t)
+  S.entry, S.rec, S.L, S.pg, S.rstatus = t.entry, t.rec, t.L, t.pg or 1, t.status
+end
+
 local function prefetch()
   local missing = {}
   for _k, e in ipairs(all_entries()) do if not sread(f_rec(e)) then missing[#missing + 1] = e end end
@@ -535,9 +555,10 @@ local function prefetch()
       if S.pf then S.pf.done = S.pf.done + 1 end
       if body and decode(body) then swrite(f_rec(e), body) end
       if S.pf and S.pf.done >= S.pf.total then S.pf = nil end
-      if S.want == e.id and body then
-        local r = decode(body)
-        if r then S.rec, S.L, S.pg, S.want, S.status = r, layout(r, e), 1, nil, nil; refresh(true) end
+      if body then
+        local _i, t = find_tab(e.id)
+        local r = t and not t.rec and decode(body) or nil
+        if r then t.rec, t.L, t.status = r, layout(r, e), nil; sync_active(t); refresh(true) end
       end
     end, false)
   end
@@ -647,22 +668,55 @@ local function go(screen)
   refresh(true)
 end
 
-local function open_recipe(e)
-  S.entry, S.rec, S.L, S.pg = e, nil, nil, 1
-  go('recipe')
+local function fetch_recipe(t)
+  local e = t.entry
   local cached = sread(f_rec(e))
   local r = cached and decode(cached) or nil
-  if r then S.rec, S.L = r, layout(r, e); return end
-  S.want, S.status = e.id, 'Loading recipe...'
+  if r then t.rec, t.L, t.status = r, layout(r, e), nil; sync_active(t); return end
+  t.status, t.loading = 'Loading recipe...', true
+  sync_active(t)
   get(BASE .. e.path .. '?r=' .. tostring(e.rev or ''), function(body, err)
-    if S.want ~= e.id then return end
+    t.loading = false
     local x = body and decode(body) or nil
     if x then
       swrite(f_rec(e), body)
-      S.rec, S.L, S.want, S.status = x, layout(x, e), nil, nil
-    else S.status = 'Could not load this recipe (' .. tostring(err or 'bad data') .. ').' end
+      if not t.rec then t.rec, t.L, t.status = x, layout(x, e), nil end
+    elseif not t.rec then t.status = 'Could not load this recipe (' .. tostring(err or 'bad data') .. ').' end
+    sync_active(t)
     refresh(true)
   end, true)
+end
+
+-- show a recipe: switches to its tab if it is already open, else opens a new tab
+-- (the least recently used tab makes room when 3 are open)
+local function open_recipe(e)
+  save_tab()
+  local _i, t = find_tab(e.id)
+  if not t then
+    if #S.tabs >= MAX_TABS then
+      local oldest = 1
+      for i, x in ipairs(S.tabs) do if (x.used or 0) < (S.tabs[oldest].used or 0) then oldest = i end end
+      table.remove(S.tabs, oldest)
+    end
+    t = { entry = e, pg = 1 }
+    S.tabs[#S.tabs + 1] = t
+  end
+  S.useq = S.useq + 1
+  t.used = S.useq
+  load_tab(t)
+  go('recipe')
+  if not t.rec and not t.loading then fetch_recipe(t) end
+end
+
+local function switch_tab(i)
+  local t = S.tabs[i]
+  if not t or (S.entry and S.entry.id == t.entry.id) then return end
+  save_tab()
+  S.useq = S.useq + 1
+  t.used = S.useq
+  load_tab(t)
+  if not t.rec and not t.loading then fetch_recipe(t) end
+  refresh(true)
 end
 
 ------------------------------------------------------------------ drawing: home
@@ -715,7 +769,7 @@ end
 
 local MENU_ROWS_Y = 186
 local SORTS = { { 'az', 'A to Z' }, { 'rating', 'Rating' }, { 'newest', 'Newest' } }
-local BACK = { x = 18, y = 20, w = 96, h = 46 }
+local BACK = { x = 16, y = 10, w = 92, h = 46 }   -- the same Back pill on every screen
 local function menu_rows()
   local n, all = saved_count()
   return {
@@ -772,10 +826,10 @@ end
 
 local function draw_list(gg)
   local L = S.list
-  pill(gg, BACK.x, 16, BACK.w, BACK.h, 'Back', 3)
-  local tx = 130
-  if L.icon and draw_art(gg, L.icon, 128, 19) then tx = 182 end
-  text(gg, tx, 22, fit(L.name, 'large', W - tx - 16), 'large')
+  pill(gg, BACK.x, BACK.y, BACK.w, BACK.h, 'Back', 3)
+  local tx = 124
+  if L.icon and draw_art(gg, L.icon, 122, 14) then tx = 176 end
+  text(gg, tx, 17, fit(L.name, 'large', W - tx - 16), 'large')
   double_rule(gg, 72)
   local np, per = list_pages()
   local n = #L.recipes
@@ -809,22 +863,42 @@ end
 
 ------------------------------------------------------------------ drawing: recipe
 
-local function recipe_buttons() return { 'Back', 'Ingredients', 'Method' } end
-local function button_rect(k, n)
-  local bw = (W - 32 - (n - 1) * 10) // n
-  return 16 + (k - 1) * (bw + 10), BTN_Y, bw, BTN_H
+local function recipe_buttons() return { 'Ingredients', 'Method' } end
+local TAB_X, TAB_GAP = BACK.x + BACK.w + 10, 6
+local function tab_rect(i)
+  local n = math.max(1, #S.tabs)
+  local w = (W - 14 - TAB_X - (MAX_TABS - 1) * TAB_GAP) // MAX_TABS
+  return { x = TAB_X + (i - 1) * (w + TAB_GAP), y = BACK.y, w = w, h = BACK.h }
+end
+local function close_rect(r) return { x = r.x + r.w - 40, y = r.y, w = 40, h = r.h } end
+local BTN_W = { 176, 140, 100 }   -- Ingredients, Method, then the "1 of 5" label
+local function button_rect(k, _n)
+  local x = 16
+  for i = 1, k - 1 do x = x + BTN_W[i] + 10 end
+  return x, BTN_Y, BTN_W[k], BTN_H
 end
 
 local function draw_recipe(gg)
   local np = S.L and #S.L.pages or 1
-  local head = S.entry and S.entry.title or 'Recipe'
-  if S.L and S.pg == 1 then head = (S.list and S.list.name) or '' end
-  text(gg, 18, 14, fit(head, 'small', W - 140), 'small')
-  if S.L then text_right(gg, W - 18, 14, S.pg .. ' of ' .. np, 'small') end
-  double_rule(gg, 44)
+  pill(gg, BACK.x, BACK.y, BACK.w, BACK.h, 'Back', 3)
+  for i, t in ipairs(S.tabs) do
+    local r = tab_rect(i)
+    local active = S.entry and S.entry.id == t.entry.id
+    rrect(gg, r.x, r.y, r.w, r.h, r.h // 2, active and 3 or 1, true)
+    local room = r.w - (active and 52 or 24)
+    local title = t.entry.title or '?'
+    if tw('small', title) > room then title = title:match('%S+') or title end
+    text(gg, r.x + 14, r.y + (r.h - 20) // 2 - 1, fit(title, 'small', room), 'small')
+    if active then
+      local cx, cy = r.x + r.w - 24, r.y + r.h // 2
+      gg:line(cx - 7, cy - 7, cx + 7, cy + 7, { line_width = 3 })
+      gg:line(cx - 7, cy + 7, cx + 7, cy - 7, { line_width = 3 })
+    end
+  end
+  double_rule(gg, 62)
   if not S.L then
     local y = PAGE_TOP + 20
-    for _k, l in ipairs(wrap(S.status or 'Loading recipe...', 'medium', W - 40)) do text(gg, MX, y, l, 'medium'); y = y + LH.medium end
+    for _k, l in ipairs(wrap(S.rstatus or 'Loading recipe...', 'medium', W - 40)) do text(gg, MX, y, l, 'medium'); y = y + LH.medium end
   else
     local id = S.entry and S.entry.id
     local mine = id and S.ratings[id] or 0
@@ -861,7 +935,12 @@ local function draw_recipe(gg)
   end
   for k, b in ipairs(recipe_buttons()) do
     local x, y, bw, bh = button_rect(k, 3)
-    pill(gg, x, y, bw, bh, b, k == 1 and 3 or 2)
+    pill(gg, x, y, bw, bh, b, 2)
+  end
+  if S.L then
+    local x, y, bw, bh = button_rect(3, 3)
+    local s = S.pg .. ' of ' .. np
+    text(gg, x + (bw - tw('medium', s)) // 2, y + (bh - 24) // 2 - 1, s, 'medium')
   end
 end
 
@@ -886,10 +965,25 @@ local function in_rect(x, y, r) return x >= r.x and x < r.x + r.w and y >= r.y a
 local function open_list(L) S.list, S.lpage = L, 1; go('list') end
 
 local function go_back()
-  if S.screen == 'recipe' then S.want, S.status = nil, nil; refresh_list(); go(S.list and 'list' or 'home'); return true end
+  if S.screen == 'recipe' then save_tab(); refresh_list(); go(S.list and 'list' or 'home'); return true end
   if S.screen == 'list' then go(S.list and S.list.kind ~= 'cat' and 'menu' or 'home'); return true end
   if S.screen == 'menu' then go('home'); return true end
   return false
+end
+
+-- close the active tab: show a neighbouring tab, or go back to the list when it was the last
+local function close_tab(i)
+  local t = S.tabs[i]
+  if not t then return end
+  table.remove(S.tabs, i)
+  if #S.tabs == 0 then S.entry, S.rec, S.L, S.rstatus = nil, nil, nil, nil; refresh_list(); go(S.list and 'list' or 'home'); return end
+  local n = S.tabs[math.min(i, #S.tabs)]
+  S.entry = nil
+  S.useq = S.useq + 1
+  n.used = S.useq
+  load_tab(n)
+  if not n.rec and not n.loading then fetch_recipe(n) end
+  refresh(true)
 end
 
 local function turn(d)
@@ -968,7 +1062,7 @@ local function tap(x, y)
       ry = ry + r.h
     end
   elseif S.screen == 'list' then
-    if in_rect(x, y, { x = BACK.x, y = 16, w = BACK.w, h = BACK.h }) then go_back(); return end
+    if in_rect(x, y, BACK) then go_back(); return end
     local _np, per = list_pages()
     if S.list.sortable and in_rect(x, y, list_sort_rect()) then
       S.sorts[S.list.id] = SORT_NEXT[sort_of(S.list.id)] or 'az'
@@ -981,16 +1075,25 @@ local function tap(x, y)
       if e then open_recipe(e) end
     end
   elseif S.screen == 'recipe' then
+    if in_rect(x, y, BACK) then go_back(); return end
+    for i, t in ipairs(S.tabs) do
+      local r = tab_rect(i)
+      if in_rect(x, y, r) then
+        if S.entry and S.entry.id == t.entry.id then
+          if in_rect(x, y, close_rect(r)) then close_tab(i) end
+        else switch_tab(i) end
+        return
+      end
+    end
     for k, b in ipairs(recipe_buttons()) do
       local bx, by, bw, bh = button_rect(k, 3)
       if x >= bx and x < bx + bw and y >= by and y < by + bh then
-        if b == 'Back' then go_back()
-        elseif S.L and b == 'Ingredients' then if S.pg ~= S.L.ing_page then S.pg = S.L.ing_page; turned() end
+        if S.L and b == 'Ingredients' then if S.pg ~= S.L.ing_page then S.pg = S.L.ing_page; turned() end
         elseif S.L and b == 'Method' then if S.pg ~= S.L.method_page then S.pg = S.L.method_page; turned() end end
         return
       end
     end
-    if y > 50 and y < BTN_Y then
+    if y > 72 and y < BTN_Y then
       if x > W * 2 // 3 then turn(1) elseif x < W // 3 then turn(-1) end
     end
   end

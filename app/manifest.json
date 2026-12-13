@@ -1,9 +1,9 @@
 {
   "app_id": "recipebook",
   "display_name": "Recipe Book",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "author": "Josh",
-  "description": "Your recipes from the RecipeBook repo: a cottage kitchen home, recipe types as notebook pages, star ratings, notes, sorting, and offline reading in pages.",
+  "description": "Your recipes from the RecipeBook repo: a cottage kitchen home, recipe types as notebook pages, star ratings, notes, sorting, recipe tabs, and offline reading in pages.",
   "entry": "index.lua",
   "api": "2.18",
   "permissions": ["net"]
