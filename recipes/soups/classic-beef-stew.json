@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "classic-beef-stew",
+  "title": "Classic Beef Stew",
+  "category": "soups",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/beef-stew-with-carrots-potatoes.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Well-marbled chuck braised in the oven with red wine, carrots and baby potatoes until fall-apart tender.",
+  "servings": 6,
+  "time": {
+    "prep": 30,
+    "cook": 210,
+    "total": 240
+  },
+  "tags": [
+    "beef",
+    "stew",
+    "braise",
+    "winter"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "3 lb boneless beef chuck, well-marbled, cut into 1 1/2-inch pieces",
+        "2 tsp salt",
+        "1 tsp black pepper, freshly ground",
+        "3 Tbsp olive oil",
+        "2 medium yellow onions, cut into 1-inch chunks",
+        "7 garlic cloves, peeled and smashed",
+        "2 Tbsp balsamic vinegar",
+        "1 1/2 Tbsp tomato paste",
+        "1/4 cup all-purpose flour",
+        "2 cups dry red wine",
+        "2 cups beef broth",
+        "2 cups water",
+        "1 bay leaf",
+        "1/2 tsp dried thyme",
+        "1 1/2 tsp sugar",
+        "4 large carrots, cut into 1-inch diagonal chunks",
+        "1 lb small white potatoes (baby Yukons), halved",
+        "Fresh chopped parsley, optional"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 325 F with a rack in the lower middle.",
+        "Pat the beef dry and season with the salt and pepper. Heat 1 Tbsp oil in a Dutch oven over medium-high heat.",
+        "Brown the beef in 3 batches, about 5 minutes each, adding oil for each batch and not crowding the pot. Set the meat aside.",
+        "Cook the onions, garlic and balsamic vinegar about 5 minutes, scraping up the browned bits. Add the tomato paste and cook 1 minute more.",
+        "Return the beef and its juices to the pot. Sprinkle in the flour and stir 1 to 2 minutes, until dissolved.",
+        "Add the wine, broth, water, bay leaf, thyme and sugar. Stir, bring to a boil, cover and braise in the oven 2 hours.",
+        "Add the carrots and potatoes, cover and return to the oven about 1 hour, until the vegetables and meat are tender and the broth has thickened.",
+        "Discard the bay leaf, adjust the seasoning and serve, topped with parsley if you like."
+      ]
+    }
+  ],
+  "notes": [
+    "Without an oven-safe pot, simmer covered over very low heat on the stove for about the same time.",
+    "Slow cooker: brown the beef and cook the onions first, then cook everything on high 4 to 5 hours.",
+    "Even better the next day. Refrigerate up to 3 days or freeze up to 3 months.",
+    "If still thin at the end, whisk in a paste of softened butter and flour at a simmer."
+  ],
+  "added": "2026-12-15"
+}

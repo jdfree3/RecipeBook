@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "egg-muffin-cups",
+  "title": "Egg Muffin Cups",
+  "category": "breakfast",
+  "source": {
+    "name": "Wholesome Yum",
+    "url": "https://www.wholesomeyum.com/egg-muffins/"
+  },
+  "author": "Maya Krampf",
+  "description": "Make-ahead baked egg cups filled with roasted broccoli, cauliflower and red pepper. Low carb and good for meal prep.",
+  "yield": "12 muffins",
+  "servings": 12,
+  "time": {
+    "prep": 10,
+    "cook": 35,
+    "total": 45
+  },
+  "tags": [
+    "eggs",
+    "low carb",
+    "meal prep",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "For the vegetables",
+      "items": [
+        "1 cup broccoli, cut into 1/2-inch florets",
+        "1 cup cauliflower, cut into 1/2-inch florets",
+        "1 cup red bell pepper, chopped into 1/2-inch pieces",
+        "2 cloves garlic, minced",
+        "2 tbsp olive oil"
+      ]
+    },
+    {
+      "name": "For the egg base",
+      "items": [
+        "8 large eggs",
+        "1/4 cup heavy cream (or any milk)",
+        "1 tsp sea salt",
+        "1/2 tsp black pepper",
+        "3/4 cup shredded cheddar cheese"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 400 F. Line a baking sheet with parchment or greased foil.",
+        "Toss the broccoli, cauliflower, pepper, garlic and olive oil together in a bowl.",
+        "Spread the vegetables in one layer on the sheet and roast 15 to 20 minutes, until the broccoli edges are browned.",
+        "Line a 12-cup muffin tin with parchment or silicone liners and leave the oven on.",
+        "Divide the roasted vegetables evenly among the cups.",
+        "Whisk the eggs, cream, salt and pepper, stir in the cheese, and pour over the vegetables.",
+        "Bake 15 to 20 minutes, until the eggs are set."
+      ]
+    }
+  ],
+  "notes": [
+    "Always cook fillings first. Raw vegetables make the muffins watery and raw meat will not cook through.",
+    "Some deflating as they cool is normal. Cooling them in the tin slows it.",
+    "Refrigerate up to 5 days. Reheat in the microwave about 30 seconds, or in a 350 F oven about 10 minutes.",
+    "Freeze wrapped individually up to 3 months. Thaw in the fridge overnight."
+  ],
+  "added": "2026-12-15"
+}

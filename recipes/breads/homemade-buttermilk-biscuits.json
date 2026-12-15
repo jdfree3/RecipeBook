@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "homemade-buttermilk-biscuits",
+  "title": "Homemade Buttermilk Biscuits",
+  "category": "breads",
+  "source": {
+    "name": "Sally's Baking Addiction",
+    "url": "https://sallysbakingaddiction.com/flaky-buttermilk-biscuits/"
+  },
+  "author": "Sally McKenney",
+  "description": "Tall, flaky biscuits made with cold butter and buttermilk, folded to build layers.",
+  "yield": "8 to 11 biscuits",
+  "time": {
+    "prep": 15,
+    "cook": 20,
+    "total": 35
+  },
+  "tags": [
+    "biscuits",
+    "buttermilk",
+    "flaky",
+    "breakfast"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 1/2 cups (313g) all-purpose flour, spooned and leveled, plus extra for hands and surface",
+        "1 Tbsp baking powder",
+        "1/2 tsp baking soda",
+        "1 tsp salt",
+        "1/2 cup (8 Tbsp; 113g) unsalted butter, cubed and very cold",
+        "1 cup + 2 Tbsp (270 ml) cold buttermilk, divided",
+        "2 tsp (14g) honey"
+      ]
+    },
+    {
+      "name": "Optional topping",
+      "items": [
+        "2 Tbsp (28g) butter, melted",
+        "1 Tbsp (21g) honey"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 425 F.",
+        "Combine the flour, baking powder, baking soda and salt in a large bowl or food processor. Cut in the cold butter with a pastry cutter, or pulse, until coarse crumbs form.",
+        "Move to a bowl if you used a processor. Make a well, add 1 cup of the buttermilk and the honey, and fold until it starts to come together. The dough will be shaggy and crumbly.",
+        "Turn it onto a well-floured surface and gather it with floured hands. Flatten to a 3/4-inch thick rectangle, fold one side to the center and the other over it, turn 90 degrees and repeat. Do three rounds of folding.",
+        "Cut 2.5 or 3 inch rounds with a biscuit cutter, pressing straight down without twisting. Re-roll scraps. Place the biscuits touching in a 10-inch cast iron skillet or on a parchment-lined sheet.",
+        "Brush the tops with the remaining 2 Tbsp buttermilk and bake 18 to 20 minutes, until golden brown.",
+        "If using the topping, whisk the melted butter and honey and brush over the warm biscuits."
+      ]
+    }
+  ],
+  "notes": [
+    "Keep leftovers covered up to 5 days. Baked biscuits freeze up to 3 months.",
+    "The shaped dough can be frozen up to 3 months or refrigerated up to 2 days. Thaw overnight and continue from cutting.",
+    "No buttermilk: add 2 tsp lemon juice or vinegar to milk to make 1 cup and let it sit 5 minutes.",
+    "Twisting the cutter seals the edges and stops the biscuits from rising."
+  ],
+  "added": "2026-12-15"
+}

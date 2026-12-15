@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "old-fashioned",
+  "title": "Old Fashioned",
+  "category": "drinks",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/best-old-fashioned-cocktail/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "A bourbon old fashioned sweetened with maple syrup instead of simple syrup.",
+  "yield": "1 drink",
+  "servings": 1,
+  "time": {
+    "prep": 3,
+    "total": 3
+  },
+  "tags": [
+    "cocktail",
+    "bourbon",
+    "stirred"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 ounces bourbon",
+        "1/2 to 1 teaspoon maple syrup, to taste",
+        "2 dashes Angostura bitters",
+        "Ice, preferably large cubes",
+        "Orange peel, for garnish",
+        "Optional: 1 Luxardo cherry or other cocktail cherry, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Pour the bourbon into a rocks glass, add 1/2 teaspoon maple syrup and a couple of dashes of bitters, and stir.",
+        "Add a large ice cube, or several small ones, and stir in a circle about 20 seconds until very cold. Taste and add up to 1/4 to 1/2 teaspoon more maple syrup if you want it sweeter.",
+        "Cut a wide strip of orange peel with a vegetable peeler, twist it skin side down over the drink to release the oils, and drop it in."
+      ]
+    }
+  ],
+  "notes": [
+    "For a batch, put ice in a pitcher, multiply the bourbon, maple syrup and bitters, stir, and pour over fresh ice.",
+    "Rye whiskey also works if you like it less sweet."
+  ],
+  "added": "2026-12-15"
+}

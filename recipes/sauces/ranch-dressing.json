@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "ranch-dressing",
+  "title": "Ranch Dressing",
+  "category": "sauces",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/ranch-dressing.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Creamy homemade ranch with fresh dill and chives, thinned with a little milk.",
+  "servings": 10,
+  "time": {
+    "prep": 20,
+    "total": 20
+  },
+  "tags": [
+    "ranch",
+    "dressing",
+    "dip",
+    "herbs"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "3/4 cup sour cream",
+        "1/4 cup mayonnaise",
+        "1/4 cup milk",
+        "1 garlic clove, minced",
+        "1/2 tsp salt",
+        "1/4 tsp freshly ground black pepper",
+        "1/8 tsp sugar",
+        "2 Tbsp fresh chopped dill",
+        "1/4 cup fresh chopped chives",
+        "1 Tbsp fresh lemon juice (from about 1 lemon)",
+        "1/8 tsp Worcestershire sauce",
+        "A few dashes of Tabasco sauce"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Whisk the sour cream, mayonnaise and milk together in a medium bowl.",
+        "Add the garlic, salt, pepper, sugar, dill, chives, lemon juice, Worcestershire and Tabasco.",
+        "Stir until evenly combined and chill until ready to serve."
+      ]
+    }
+  ],
+  "notes": [
+    "Keeps up to 4 days in an airtight container in the fridge.",
+    "It thickens as it chills. Stir in a little milk to thin it before serving."
+  ],
+  "added": "2026-12-15"
+}

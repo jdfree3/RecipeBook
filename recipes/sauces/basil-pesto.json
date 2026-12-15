@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "basil-pesto",
+  "title": "Basil Pesto",
+  "category": "sauces",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/how-to-make-basil-pesto/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "Fresh basil pesto blended with nuts, Parmesan, lemon, garlic and plenty of olive oil.",
+  "yield": "1 cup, enough for about 12 oz pasta",
+  "time": {
+    "prep": 15,
+    "total": 15
+  },
+  "tags": [
+    "pesto",
+    "basil",
+    "no cook",
+    "vegetarian"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "About 1/3 cup raw pine nuts, almonds, walnuts, pecans or pepitas",
+        "2 cups packed fresh basil leaves (about 3 oz, or 2 large bunches)",
+        "1/4 cup grated Parmesan",
+        "1 tablespoon lemon juice",
+        "2 garlic cloves, roughly chopped",
+        "1/2 teaspoon fine sea salt",
+        "1/2 cup extra-virgin olive oil"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Optional: toast the nuts in a skillet over medium heat 3 to 5 minutes, stirring often, then let them cool briefly.",
+        "Put the basil, nuts, Parmesan, lemon juice, garlic and salt in a food processor or blender. With the motor running, slowly pour in the olive oil. Blend until mostly smooth but a little textured.",
+        "Taste and adjust. Add salt if the basil tastes bitter, more Parmesan for a cheesier pesto, or more oil to thin it. Pasta water also thins it.",
+        "Use right away, or refrigerate covered up to 1 week."
+      ]
+    }
+  ],
+  "notes": [
+    "To freeze, portion into an ice cube tray, then move the cubes to a freezer bag. Keeps 3 to 4 months.",
+    "Toss with pasta off the heat with a splash of the starchy cooking water for a creamy coating.",
+    "Replace the Parmesan with 1 tbsp nutritional yeast for dairy-free, and use pepitas or sunflower seeds for nut-free."
+  ],
+  "added": "2026-12-15"
+}

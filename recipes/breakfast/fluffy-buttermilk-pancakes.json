@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "fluffy-buttermilk-pancakes",
+  "title": "Fluffy Buttermilk Pancakes",
+  "category": "breakfast",
+  "source": {
+    "name": "Sally's Baking Addiction",
+    "url": "https://sallysbakingaddiction.com/buttermilk-pancakes-recipe/"
+  },
+  "author": "Sally McKenney",
+  "description": "Thick, tender diner-style pancakes with a tangy buttermilk batter.",
+  "yield": "14 to 16 four-inch pancakes",
+  "time": {
+    "prep": 20,
+    "cook": 4,
+    "total": 30
+  },
+  "tags": [
+    "pancakes",
+    "buttermilk",
+    "weekend"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "6 Tbsp (85g) unsalted butter, melted and slightly cooled, plus extra for greasing",
+        "2 1/4 cups (281g) all-purpose flour, spooned and leveled",
+        "1/3 cup (67g) granulated sugar",
+        "1 1/4 tsp baking powder",
+        "1/2 tsp baking soda",
+        "1/4 tsp salt",
+        "2 large eggs",
+        "2 cups (480ml) buttermilk",
+        "1 tsp pure vanilla extract"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Melt the butter and let it cool until it is no longer hot.",
+        "In a large bowl, whisk the flour, sugar, baking powder, baking soda and salt.",
+        "In a second bowl, whisk the eggs, buttermilk and vanilla, then whisk in the melted butter.",
+        "Pour the wet mixture into the dry and whisk gently until no dry flour is left on the bottom. The batter will be thick and a few lumps are fine. Let it rest while the pan heats.",
+        "Heat a griddle or large skillet over medium heat and grease it well with butter or nonstick spray.",
+        "Pour a heaping 1/4 cup of batter per pancake. Cook about 2 minutes, until the edges look set and holes appear around the border.",
+        "Flip and cook 1 to 2 minutes more. Grease the pan again between batches.",
+        "Keep finished pancakes warm in a 200 F oven and serve with toppings."
+      ]
+    }
+  ],
+  "notes": [
+    "Leftovers keep in the fridge up to 5 days and in the freezer up to 3 months.",
+    "Reheat in the microwave, or covered with foil on a lined sheet at 350 F for 6 to 8 minutes.",
+    "Use real buttermilk. Avoid high heat, and set an electric griddle to 375 F.",
+    "Chocolate chips, berries or chopped nuts can be folded into the batter."
+  ],
+  "added": "2026-12-15"
+}

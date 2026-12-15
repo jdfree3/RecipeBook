@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "beef-chili",
+  "title": "Beef Chili",
+  "category": "mains",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/classic-beef-chili.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "A rich bean-free chili with tenderized ground beef, three chile flavors and a bright squeeze of lime at the end.",
+  "servings": 6,
+  "time": {
+    "prep": 30,
+    "cook": 150,
+    "total": 180
+  },
+  "tags": [
+    "beef",
+    "chili",
+    "slow simmer",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 1/2 lb 85% lean ground beef",
+        "2 tsp salt",
+        "3/4 tsp baking soda",
+        "2 Tbsp vegetable oil",
+        "1 large yellow onion (or 2 small), minced",
+        "4 garlic cloves, minced",
+        "1 red bell pepper, minced",
+        "2 Tbsp ancho chile powder",
+        "1 Tbsp chipotle chile powder",
+        "1 Tbsp ground cumin",
+        "1 tsp dried oregano",
+        "1/2 tsp ground coriander",
+        "1 tsp smoked paprika",
+        "1/4 tsp cinnamon, optional",
+        "2 Tbsp cornmeal",
+        "3 cups beef broth",
+        "1 (28-oz) can crushed tomatoes",
+        "1/4 cup tomato paste",
+        "1 Tbsp molasses, optional",
+        "1 Tbsp fresh lime juice, from about 1 lime"
+      ]
+    },
+    {
+      "name": "For serving, optional",
+      "items": [
+        "Cilantro",
+        "Lime wedges",
+        "Sour cream",
+        "Shredded cheese",
+        "Sliced scallions"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "In a large bowl, mix the beef with the salt, baking soda and 1 Tbsp water by hand. Let it sit on the counter 20 minutes.",
+        "Heat the oil in a large pot over medium heat. Cook the onion, garlic and bell pepper, stirring often, 4 to 6 minutes, until soft.",
+        "Add the beef and turn the heat to high. Break it into roughly 1/4-inch pieces and brown 10 to 12 minutes. Do not drain the liquid it releases.",
+        "Stir in the chile powders, cumin, oregano, coriander, paprika and cinnamon. Cook 1 to 2 minutes, until fragrant.",
+        "Stir in the cornmeal, broth, tomatoes, tomato paste and molasses. Bring to a boil, then lower the heat, cover and simmer 2 hours.",
+        "Skim the fat from the surface. Leaving a little in adds flavor.",
+        "Stir in the lime juice and adjust the seasoning. Add a splash of water to thin, or simmer uncovered to thicken."
+      ]
+    }
+  ],
+  "notes": [
+    "Refrigerate in shallow containers up to 3 days, or freeze up to 3 months. Reheat on the stove until bubbling, adding water if too thick.",
+    "For beans, stir in one or two drained cans in the last few minutes so they heat through.",
+    "Use less chipotle powder for less heat, or add cayenne at the end for more.",
+    "Fresh tomatoes do not work in this recipe."
+  ],
+  "added": "2026-12-15"
+}

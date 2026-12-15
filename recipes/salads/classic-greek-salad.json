@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "classic-greek-salad",
+  "title": "Classic Greek Salad",
+  "category": "salads",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/greek-salad.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "A lettuce-free horiatiki with cucumber, peppers, tomatoes, olives, dill and feta in a red wine vinaigrette, with quick-pickled onions.",
+  "yield": "4 to 6 servings",
+  "time": {
+    "prep": 30,
+    "total": 30
+  },
+  "tags": [
+    "greek",
+    "no cook",
+    "feta",
+    "vegetarian"
+  ],
+  "ingredients": [
+    {
+      "name": "Pickled red onion",
+      "items": [
+        "1/2 medium red onion, halved and thinly sliced",
+        "1/4 cup red wine vinegar",
+        "1/4 cup cold water"
+      ]
+    },
+    {
+      "name": "Dressing",
+      "items": [
+        "6 tablespoons red wine vinegar",
+        "3/4 teaspoon salt",
+        "1/4 teaspoon freshly ground black pepper",
+        "1 teaspoon honey",
+        "1 garlic clove, minced",
+        "3/4 teaspoon dried oregano",
+        "1/2 cup extra-virgin olive oil"
+      ]
+    },
+    {
+      "name": "Salad",
+      "items": [
+        "1 English cucumber, seeded, cut into 3/4-inch chunks",
+        "2 bell peppers (red, yellow or orange), cut into 3/4-inch chunks",
+        "1 pint cherry or grape tomatoes, halved",
+        "3/4 cup Kalamata olives",
+        "3 Tbsp fresh chopped dill",
+        "8 oz feta cheese, diced"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Put the sliced red onion in a small bowl, cover with the vinegar and water, and leave 15 minutes while you prep the rest.",
+        "In a bowl big enough for the whole salad, whisk the vinegar, salt, pepper, honey, garlic and oregano. Whisk in the olive oil slowly until emulsified.",
+        "Add the cucumber, peppers, tomatoes, olives and dill to the dressing.",
+        "Drain the onions and add them with the feta. Toss, taste and adjust the seasoning.",
+        "Serve right away, or refrigerate up to 3 hours and let it sit at room temperature about 30 minutes before serving."
+      ]
+    }
+  ],
+  "notes": [
+    "Authentic Greek salad has no lettuce.",
+    "English cucumbers need no peeling and have fewer seeds.",
+    "Quick-pickling tames the onion's sharpness and adds color and crunch."
+  ],
+  "added": "2026-12-15"
+}

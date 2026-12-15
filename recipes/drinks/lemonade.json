@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "lemonade",
+  "title": "Lemonade",
+  "category": "drinks",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/lemonade.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Fresh squeezed lemonade sweetened with a simple syrup so there is no sugar left at the bottom of the glass.",
+  "servings": 6,
+  "time": {
+    "prep": 15,
+    "cook": 5,
+    "total": 20
+  },
+  "tags": [
+    "lemon",
+    "summer",
+    "non-alcoholic",
+    "pitcher"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 cup sugar",
+        "5 cups cold water, divided",
+        "1 cup fresh lemon juice, from 6 to 8 lemons",
+        "1 lemon, thinly sliced"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Combine the sugar and 1 cup of the water in a small saucepan. Simmer over medium heat 2 to 3 minutes, until the sugar dissolves, then let the syrup cool.",
+        "In a glass pitcher, mix the lemon juice, the remaining 4 cups water and the cooled syrup.",
+        "Add the lemon slices and chill. Serve over ice, with more lemon juice if you like it tarter."
+      ]
+    }
+  ],
+  "notes": [
+    "Keeps about 5 days in the fridge in an airtight container. Stir before serving.",
+    "Roll the lemons on the counter before juicing to get more juice.",
+    "It gets more tart as it chills. Herbs or berries can infuse as it sits."
+  ],
+  "added": "2026-12-15"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "deviled-eggs",
+  "title": "Deviled Eggs",
+  "category": "snacks",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/deviled-eggs.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Classic deviled eggs with a sieved yolk filling flavored with mustard, vinegar, Worcestershire and herbs.",
+  "yield": "12 filled egg halves",
+  "servings": 12,
+  "time": {
+    "prep": 20,
+    "cook": 20,
+    "total": 40
+  },
+  "tags": [
+    "eggs",
+    "party",
+    "appetizer",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "6 large eggs",
+        "3 tbsp good-quality mayonnaise",
+        "1 1/2 tsp cider vinegar",
+        "1 tsp whole grain mustard",
+        "1/4 tsp Worcestershire sauce",
+        "1/8 tsp salt",
+        "1/8 tsp ground black pepper",
+        "1/8 tsp sugar",
+        "Pinch of cayenne",
+        "1 tbsp finely chopped mixed herbs (chives, parsley, dill or tarragon), plus extra for garnish",
+        "Paprika, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Boil the eggs 11 minutes, then chill in an ice bath 10 minutes. Peel them under cool running water.",
+        "Halve the eggs lengthwise and take out the yolks. Arrange the whites on a platter.",
+        "Press the yolks through a fine sieve, then mash with the mayonnaise, vinegar, mustard, Worcestershire, salt, pepper, sugar, cayenne and herbs. Taste and adjust.",
+        "Pipe or spoon the filling into the whites. Finish with paprika and extra herbs."
+      ]
+    }
+  ],
+  "notes": [
+    "Store the whites and filling separately up to a day and fill the eggs close to serving.",
+    "Filled eggs keep up to a day in a single layer in a covered container. Add paprika and herbs just before serving.",
+    "Dijon can replace the whole grain mustard. Avoid yellow mustard.",
+    "A food processor can replace the sieve."
+  ],
+  "added": "2026-12-15"
+}

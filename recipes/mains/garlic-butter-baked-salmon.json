@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "garlic-butter-baked-salmon",
+  "title": "Garlic Butter Baked Salmon",
+  "category": "mains",
+  "source": {
+    "name": "Spend With Pennies",
+    "url": "https://www.spendwithpennies.com/garlic-butter-baked-salmon/"
+  },
+  "author": "Holly Nilsson",
+  "description": "A whole salmon fillet baked in a foil pouch with dill, lemon and garlic butter, then broiled to brown the top.",
+  "servings": 6,
+  "time": {
+    "prep": 10,
+    "cook": 20,
+    "total": 30
+  },
+  "tags": [
+    "salmon",
+    "fish",
+    "oven",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 salmon fillet, 3 lb",
+        "6 sprigs fresh dill",
+        "2 lemons, thinly sliced",
+        "4 cloves garlic, minced",
+        "4 tablespoons unsalted butter",
+        "Kosher salt, to taste",
+        "Black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Take the salmon out of the fridge and let it sit at room temperature while you prepare the pan.",
+        "Heat the oven to 375 F. Line a rimmed baking sheet with a large piece of foil and spray it with nonstick spray.",
+        "Lay 3 dill sprigs and half the lemon slices in the middle of the foil.",
+        "Set the salmon skin side down on top and fold up the foil sides into a pouch.",
+        "Melt the butter with the garlic in a small saucepan over low heat. Pour it over the salmon and season with salt and pepper.",
+        "Top with the remaining dill and lemon slices. Tent loosely with foil and bake about 15 minutes, until nearly cooked through.",
+        "Remove the top foil. Move the rack about 6 inches below the broiler and broil 3 to 5 minutes, until the top is lightly browned."
+      ]
+    }
+  ],
+  "notes": [
+    "The salmon is done when it flakes easily with a fork. For a 3 lb fillet, bake 20 to 25 minutes at 350 F, 15 to 20 at 400 F, or 12 to 15 at 450 F.",
+    "Refrigerate leftovers up to 4 days. Freeze portions up to 6 months.",
+    "Use unsalted butter so you control the salt.",
+    "Foil steams the fish, so the skin can go soft. Broil longer for crisper skin."
+  ],
+  "added": "2026-12-15"
+}

@@ -1,17 +1,72 @@
 {
  "schema": 1,
- "updated": "2026-12-13",
- "count": 4,
+ "updated": "2026-12-15",
+ "count": 31,
  "categories": [
   {
    "id": "breakfast",
    "name": "Breakfast",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "egg-muffin-cups",
+     "title": "Egg Muffin Cups",
+     "path": "recipes/breakfast/egg-muffin-cups.json",
+     "minutes": 45,
+     "yield": "12 muffins",
+     "added": "2026-12-15",
+     "rev": "3c8dba78"
+    },
+    {
+     "id": "fluffy-buttermilk-pancakes",
+     "title": "Fluffy Buttermilk Pancakes",
+     "path": "recipes/breakfast/fluffy-buttermilk-pancakes.json",
+     "minutes": 30,
+     "yield": "14 to 16 four-inch pancakes",
+     "added": "2026-12-15",
+     "rev": "ebb781c1"
+    },
+    {
+     "id": "shakshuka",
+     "title": "Shakshuka",
+     "path": "recipes/breakfast/shakshuka.json",
+     "minutes": 35,
+     "yield": "Serves 4",
+     "added": "2026-12-15",
+     "rev": "674cc0d2"
+    }
+   ]
   },
   {
    "id": "mains",
    "name": "Mains",
    "recipes": [
+    {
+     "id": "beef-chili",
+     "title": "Beef Chili",
+     "path": "recipes/mains/beef-chili.json",
+     "minutes": 180,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "c301b163"
+    },
+    {
+     "id": "garlic-butter-baked-salmon",
+     "title": "Garlic Butter Baked Salmon",
+     "path": "recipes/mains/garlic-butter-baked-salmon.json",
+     "minutes": 30,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "83ae6caf"
+    },
+    {
+     "id": "roast-chicken",
+     "title": "Roast Chicken",
+     "path": "recipes/mains/roast-chicken.json",
+     "minutes": 120,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "e82503e9"
+    },
     {
      "id": "spinach-sweet-potato-and-lentil-dhal",
      "title": "Spinach, Sweet Potato and Lentil Dhal",
@@ -27,17 +82,101 @@
    "id": "soups",
    "name": "Soups and Stews",
    "short": "Soups",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "chicken-noodle-soup",
+     "title": "Chicken Noodle Soup",
+     "path": "recipes/soups/chicken-noodle-soup.json",
+     "minutes": 60,
+     "yield": "4 to 6 servings",
+     "added": "2026-12-15",
+     "rev": "9cbdb9b4"
+    },
+    {
+     "id": "classic-beef-stew",
+     "title": "Classic Beef Stew",
+     "path": "recipes/soups/classic-beef-stew.json",
+     "minutes": 240,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "0dadcc60"
+    },
+    {
+     "id": "classic-tomato-soup",
+     "title": "Classic Tomato Soup",
+     "path": "recipes/soups/classic-tomato-soup.json",
+     "minutes": 60,
+     "yield": "Serves 10",
+     "added": "2026-12-15",
+     "rev": "40bcd812"
+    }
+   ]
   },
   {
    "id": "salads",
    "name": "Salads",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "classic-greek-salad",
+     "title": "Classic Greek Salad",
+     "path": "recipes/salads/classic-greek-salad.json",
+     "minutes": 30,
+     "yield": "4 to 6 servings",
+     "added": "2026-12-15",
+     "rev": "af5222e4"
+    },
+    {
+     "id": "cobb-salad",
+     "title": "Cobb Salad",
+     "path": "recipes/salads/cobb-salad.json",
+     "minutes": 40,
+     "yield": "6 to 8 servings",
+     "added": "2026-12-15",
+     "rev": "3216bf1e"
+    },
+    {
+     "id": "homemade-caesar-salad",
+     "title": "Homemade Caesar Salad",
+     "path": "recipes/salads/homemade-caesar-salad.json",
+     "minutes": 25,
+     "yield": "4 generous side salads or 6 small",
+     "added": "2026-12-15",
+     "rev": "88f5eba6"
+    }
+   ]
   },
   {
    "id": "sides",
    "name": "Sides",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "creamy-mashed-potato",
+     "title": "Creamy Mashed Potato",
+     "path": "recipes/sides/creamy-mashed-potato.json",
+     "minutes": 30,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "de587aa0"
+    },
+    {
+     "id": "mashed-cauliflower",
+     "title": "Mashed Cauliflower",
+     "path": "recipes/sides/mashed-cauliflower.json",
+     "minutes": 15,
+     "yield": "about 2 cups",
+     "added": "2026-12-15",
+     "rev": "19322248"
+    },
+    {
+     "id": "perfect-roasted-broccoli",
+     "title": "Perfect Roasted Broccoli",
+     "path": "recipes/sides/perfect-roasted-broccoli.json",
+     "minutes": 25,
+     "yield": "4 side servings",
+     "added": "2026-12-15",
+     "rev": "ef2f06e9"
+    }
+   ]
   },
   {
    "id": "breads",
@@ -60,24 +199,107 @@
      "yield": "1 loaf, 12 slices",
      "added": "2026-12-02",
      "rev": "d4527990"
+    },
+    {
+     "id": "cornbread",
+     "title": "Cornbread",
+     "path": "recipes/breads/cornbread.json",
+     "minutes": 35,
+     "yield": "9 to 12 servings",
+     "added": "2026-12-15",
+     "rev": "75bba16f"
+    },
+    {
+     "id": "homemade-buttermilk-biscuits",
+     "title": "Homemade Buttermilk Biscuits",
+     "path": "recipes/breads/homemade-buttermilk-biscuits.json",
+     "minutes": 35,
+     "yield": "8 to 11 biscuits",
+     "added": "2026-12-15",
+     "rev": "503e5b31"
     }
    ]
   },
   {
    "id": "desserts",
    "name": "Desserts",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "best-chocolate-chip-cookies",
+     "title": "Best Chocolate Chip Cookies",
+     "path": "recipes/desserts/best-chocolate-chip-cookies.json",
+     "minutes": 45,
+     "yield": "40 cookies",
+     "added": "2026-12-15",
+     "rev": "c03a6792"
+    },
+    {
+     "id": "fudgy-brownies",
+     "title": "Fudgy Brownies",
+     "path": "recipes/desserts/fudgy-brownies.json",
+     "minutes": 60,
+     "yield": "24 two-inch brownies",
+     "added": "2026-12-15",
+     "rev": "b0db675d"
+    }
+   ]
   },
   {
    "id": "snacks",
    "name": "Snacks and Starters",
    "short": "Snacks",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "best-hummus",
+     "title": "Best Hummus",
+     "path": "recipes/snacks/best-hummus.json",
+     "minutes": 40,
+     "yield": "about 2 cups",
+     "added": "2026-12-15",
+     "rev": "ef54010c"
+    },
+    {
+     "id": "deviled-eggs",
+     "title": "Deviled Eggs",
+     "path": "recipes/snacks/deviled-eggs.json",
+     "minutes": 40,
+     "yield": "12 filled egg halves",
+     "added": "2026-12-15",
+     "rev": "623031f0"
+    },
+    {
+     "id": "guacamole",
+     "title": "Guacamole",
+     "path": "recipes/snacks/guacamole.json",
+     "minutes": 20,
+     "yield": "4 to 6 servings",
+     "added": "2026-12-15",
+     "rev": "0d1104aa"
+    }
+   ]
   },
   {
    "id": "drinks",
    "name": "Drinks",
    "recipes": [
+    {
+     "id": "lemonade",
+     "title": "Lemonade",
+     "path": "recipes/drinks/lemonade.json",
+     "minutes": 20,
+     "yield": "Serves 6",
+     "added": "2026-12-15",
+     "rev": "45ae2f10"
+    },
+    {
+     "id": "old-fashioned",
+     "title": "Old Fashioned",
+     "path": "recipes/drinks/old-fashioned.json",
+     "minutes": 3,
+     "yield": "1 drink",
+     "added": "2026-12-15",
+     "rev": "7479b13a"
+    },
     {
      "id": "vieux-carre",
      "title": "Vieux Carre",
@@ -93,7 +315,35 @@
    "id": "sauces",
    "name": "Sauces and Basics",
    "short": "Sauces",
-   "recipes": []
+   "recipes": [
+    {
+     "id": "basil-pesto",
+     "title": "Basil Pesto",
+     "path": "recipes/sauces/basil-pesto.json",
+     "minutes": 15,
+     "yield": "1 cup, enough for about 12 oz pasta",
+     "added": "2026-12-15",
+     "rev": "b72db981"
+    },
+    {
+     "id": "ranch-dressing",
+     "title": "Ranch Dressing",
+     "path": "recipes/sauces/ranch-dressing.json",
+     "minutes": 20,
+     "yield": "Serves 10",
+     "added": "2026-12-15",
+     "rev": "ddc71c48"
+    },
+    {
+     "id": "super-simple-marinara-sauce",
+     "title": "Super Simple Marinara Sauce",
+     "path": "recipes/sauces/super-simple-marinara-sauce.json",
+     "minutes": 50,
+     "yield": "2 cups, enough for 8 to 16 oz pasta",
+     "added": "2026-12-15",
+     "rev": "8c0203a4"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "perfect-roasted-broccoli",
+  "title": "Perfect Roasted Broccoli",
+  "category": "sides",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/perfect-roasted-broccoli-recipe/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "Broccoli roasted at high heat with just oil, salt and pepper until the edges are deep golden.",
+  "yield": "4 side servings",
+  "servings": 4,
+  "time": {
+    "prep": 5,
+    "cook": 20,
+    "total": 25
+  },
+  "tags": [
+    "broccoli",
+    "roasted",
+    "vegan",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 pound (16 ounces) broccoli florets, cut into bite-sized pieces (from 2 pounds or about 1 1/2 bunches of broccoli)",
+        "2 tablespoons extra-virgin olive oil",
+        "Salt and freshly ground black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 425 F. Line a large rimmed baking sheet if you want easy cleanup.",
+        "Toss the broccoli with the oil until lightly coated, spread in an even layer, and season with salt and pepper.",
+        "Bake 18 to 22 minutes, tossing halfway, until the florets are deeply golden at the edges. Adjust the seasoning and serve warm."
+      ]
+    }
+  ],
+  "notes": [
+    "Do not crowd the pan. Use two pans on separate racks if needed.",
+    "Stay near 425 F so the oil does not burn.",
+    "Try a drizzle of balsamic with Parmesan, or lemon juice and zest, or sesame oil and sesame seeds.",
+    "Best eaten right away, but fine as leftovers."
+  ],
+  "added": "2026-12-15"
+}

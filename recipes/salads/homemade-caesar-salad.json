@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "homemade-caesar-salad",
+  "title": "Homemade Caesar Salad",
+  "category": "salads",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/caesar-salad-recipe/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "Romaine with golden homemade croutons and a creamy mayonnaise based dressing, with no raw egg or anchovies.",
+  "yield": "4 generous side salads or 6 small",
+  "servings": 4,
+  "time": {
+    "prep": 15,
+    "cook": 10,
+    "total": 25
+  },
+  "tags": [
+    "caesar",
+    "romaine",
+    "croutons",
+    "vegetarian"
+  ],
+  "ingredients": [
+    {
+      "name": "Croutons",
+      "items": [
+        "2 large slices crusty bread, about 3/4 inch thick (about 4 oz)",
+        "2 tablespoons extra virgin olive oil",
+        "1/4 teaspoon fine salt",
+        "1/8 teaspoon garlic powder",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "name": "Caesar dressing",
+      "items": [
+        "1/2 cup mayonnaise",
+        "1 medium garlic clove, minced",
+        "2 teaspoons lemon juice, to taste",
+        "1 teaspoon Dijon mustard",
+        "1/2 teaspoon Worcestershire sauce, to taste",
+        "1/8 teaspoon fine salt",
+        "1/3 cup (1 oz) finely grated Parmesan",
+        "1 tablespoon water",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "name": "Salad",
+      "items": [
+        "2 medium heads romaine lettuce (10 oz), roughly chopped",
+        "1/3 cup (1 oz) finely grated Parmesan"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 400 F. Line a large rimmed baking sheet with parchment and a plate with a paper towel.",
+        "Cut or tear the bread into 3/4-inch pieces and spread on the sheet. Drizzle with the oil, add the salt, garlic powder and pepper, and toss by hand to coat.",
+        "Bake 10 to 12 minutes, tossing every 5 minutes, until golden but still a little chewy in the center. Drain on the paper towel and add more salt if needed.",
+        "Stir the mayonnaise, garlic, lemon juice, Dijon, Worcestershire and salt together. Stir in the Parmesan, then the water. Season well with pepper.",
+        "Just before serving, put the romaine in a large bowl and top with the croutons. Drizzle with the dressing and add most of the Parmesan. Toss gently.",
+        "Garnish with the remaining cheese and serve right away."
+      ]
+    }
+  ],
+  "notes": [
+    "Keep the components separate until serving. The dressing keeps about 5 days in the fridge.",
+    "Croutons are best within a few hours, but keep several days in a sealed bag at room temperature.",
+    "Most Worcestershire sauce contains anchovies. Look for an anchovy-free brand for a fish-free version.",
+    "Chopping your own chilled romaine gives crisper results than bagged lettuce."
+  ],
+  "added": "2026-12-15"
+}

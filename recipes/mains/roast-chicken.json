@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "roast-chicken",
+  "title": "Roast Chicken",
+  "category": "mains",
+  "source": {
+    "name": "Whole Foods Market",
+    "url": "https://www.wholefoodsmarket.com/recipes/how-cook-roast-chicken"
+  },
+  "description": "A plain roast chicken seasoned with just salt and pepper, cooked until the skin is deep golden.",
+  "servings": 6,
+  "time": {
+    "total": 120
+  },
+  "tags": [
+    "chicken",
+    "roast",
+    "basic",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 (4-pound) whole chicken, neck and giblets removed",
+        "1 teaspoon fine sea salt",
+        "1/2 teaspoon ground black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 425 F.",
+        "Trim excess fat from the neck and tail end of the chicken.",
+        "Pat the chicken very dry with paper towels and season it all over with the salt and pepper.",
+        "Set it breast side up on a rack in a small roasting pan or a 9 x 13-inch baking dish. Tuck the wings back and under.",
+        "Roast about 1 1/2 hours, basting once or twice with the pan juices, until the skin is deep golden and the juices run clear. A thermometer in the thickest part of the thigh should read 165 F.",
+        "Rest the chicken 15 minutes, then carve."
+      ]
+    }
+  ],
+  "notes": [
+    "With no rack, set the chicken straight in the pan or on a bed of chopped root vegetables. The skin may stick a little.",
+    "Check it two or three times as it roasts and cover any part that browns too fast with foil or parchment.",
+    "For more flavor, put a halved lemon and fresh herbs in the cavity.",
+    "In the last 30 minutes, brush with barbecue sauce or Dijon mustard if you like."
+  ],
+  "added": "2026-12-15"
+}

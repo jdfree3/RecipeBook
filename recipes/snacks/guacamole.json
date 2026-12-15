@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "guacamole",
+  "title": "Guacamole",
+  "category": "snacks",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/guacamole.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Chunky guacamole with lime, cumin, scallions, jalapeno and tomato.",
+  "yield": "4 to 6 servings",
+  "time": {
+    "prep": 20,
+    "total": 20
+  },
+  "tags": [
+    "avocado",
+    "dip",
+    "no cook",
+    "keto"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "3 large avocados, halved and pitted",
+        "1 1/2 tablespoons lime juice (about 1 lime), plus more to taste",
+        "Heaping 1/2 teaspoon salt",
+        "1/2 teaspoon ground cumin",
+        "3 scallions, white and light green parts, very thinly sliced",
+        "1/4 teaspoon minced garlic (from 1 clove), optional",
+        "1 jalapeno, seeded and minced (about 2 1/2 tablespoons)",
+        "1 small tomato, seeded and diced",
+        "3 tablespoons chopped fresh cilantro"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Hold an avocado half in your palm and cut a grid into the flesh with a butter knife. Scoop the cubes into a bowl and repeat with the rest.",
+        "Add the lime juice, salt, cumin, scallions, garlic and jalapeno.",
+        "Mash with a fork until blended but still chunky.",
+        "Fold in the tomato and cilantro without overmixing.",
+        "Taste and adjust the salt, lime and jalapeno. Serve with tortilla chips."
+      ]
+    }
+  ],
+  "notes": [
+    "Best made fresh or within a few hours. To hold it, press plastic wrap onto the surface and refrigerate, then bring to room temperature.",
+    "Leave the seeds and veins in the jalapeno for more heat, or swap in a serrano.",
+    "To ripen avocados, put them in a paper bag with an apple or kiwi.",
+    "The cilantro can be left out."
+  ],
+  "added": "2026-12-15"
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "best-chocolate-chip-cookies",
+  "title": "Best Chocolate Chip Cookies",
+  "category": "desserts",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/the-best-chocolate-chip-cookies.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Thick, soft chocolate chip cookies from a chilled dough, baked until golden at the edges and still soft in the middle.",
+  "yield": "40 cookies",
+  "servings": 40,
+  "time": {
+    "prep": 30,
+    "cook": 12,
+    "total": 45
+  },
+  "tags": [
+    "cookies",
+    "chocolate chip",
+    "baking"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 cup (2 sticks) unsalted butter, softened",
+        "2/3 cup granulated sugar",
+        "3/4 cup packed dark brown sugar",
+        "1 tsp vanilla extract",
+        "2 large eggs",
+        "1 tsp salt",
+        "1 tsp baking soda",
+        "2 1/2 cups all-purpose flour, spooned into the cup and leveled",
+        "2 cups (12 oz) semi-sweet chocolate chips"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Beat the butter and both sugars on medium speed 3 minutes, until light and fluffy. Scrape the bowl.",
+        "Add the vanilla and eggs and beat 2 minutes more. Scrape the bowl.",
+        "Add the salt and baking soda and beat briefly. Add the flour and mix on low until combined, then stir in the chocolate chips.",
+        "Cover and chill the dough until firm, from a few hours to overnight. Short on time: roll it into balls and chill them about 30 minutes.",
+        "Heat the oven to 350 F with a rack in the middle. Line a baking sheet with parchment.",
+        "Scoop firmly packed 1 1/2 tablespoon balls about 2 inches apart, pressing the dough tightly so the cookies bake thick.",
+        "Bake 11 to 13 minutes, until golden at the edges but still soft and pale in the center.",
+        "Cool on the sheet a few minutes, then move to a wire rack. Keep the remaining dough chilled between batches."
+      ]
+    }
+  ],
+  "notes": [
+    "Store baked cookies airtight at room temperature up to 3 days.",
+    "Freeze balls of dough on a sheet, then bag them. Bake from frozen and add 1 to 2 minutes.",
+    "Baked cookies freeze up to 3 months.",
+    "Milk, white or butterscotch chips, toffee bits or nuts can replace some of the chocolate."
+  ],
+  "added": "2026-12-15"
+}

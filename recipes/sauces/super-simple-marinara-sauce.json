@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "super-simple-marinara-sauce",
+  "title": "Super Simple Marinara Sauce",
+  "category": "sauces",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/simple-marinara-sauce-recipe/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "A five ingredient marinara made by simmering canned whole tomatoes with an onion half and whole garlic.",
+  "yield": "2 cups, enough for 8 to 16 oz pasta",
+  "time": {
+    "prep": 5,
+    "cook": 45,
+    "total": 50
+  },
+  "tags": [
+    "tomato",
+    "pasta sauce",
+    "pantry",
+    "vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 large (28 oz) can whole peeled tomatoes, with juices",
+        "1 medium yellow onion, peeled and halved",
+        "2 large garlic cloves, peeled and left whole",
+        "2 Tbsp extra-virgin olive oil",
+        "1 tsp dried oregano",
+        "Pinch of red pepper flakes, optional",
+        "Salt to taste, if needed"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Put the tomatoes with their juices, onion, garlic, olive oil, oregano and pepper flakes in a medium heavy-bottomed saucepan.",
+        "Bring to a simmer over medium-high heat, then lower to a slow, steady simmer about 45 minutes, until oil droplets float free. Crush the tomatoes against the side of the pot with a wooden spoon after about 15 minutes, and stir now and then.",
+        "Remove from the heat. Discard the onion, smash the garlic with a fork and stir it back in. Crush the tomatoes more, or blend smooth.",
+        "Add salt to taste and serve warm."
+      ]
+    }
+  ],
+  "notes": [
+    "Refrigerate covered up to 4 days or freeze up to 6 months.",
+    "Good canned tomatoes make a real difference.",
+    "It also works as a pizza sauce."
+  ],
+  "added": "2026-12-15"
+}

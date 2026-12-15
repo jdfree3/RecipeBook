@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "cornbread",
+  "title": "Cornbread",
+  "category": "breads",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/cornbread-recipe.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "A lightly sweet, tender cornbread sweetened with honey and sugar and baked in a square dish.",
+  "yield": "9 to 12 servings",
+  "time": {
+    "prep": 10,
+    "cook": 25,
+    "total": 35
+  },
+  "tags": [
+    "cornbread",
+    "quick bread",
+    "side"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 large eggs",
+        "2 tablespoons honey",
+        "3/4 cup milk, whole preferred",
+        "1 1/4 cups all-purpose flour, spooned into the cup and leveled",
+        "3/4 cup yellow cornmeal",
+        "1/4 cup plus 2 tablespoons sugar",
+        "1 tablespoon baking powder",
+        "1 teaspoon salt",
+        "1/2 cup (1 stick) unsalted butter, melted and cooled"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 350 F. Spray an 8-inch square baking dish with nonstick spray.",
+        "In a medium bowl, whisk the eggs, then whisk in the honey and the milk.",
+        "In a large bowl, whisk the flour, cornmeal, sugar, baking powder and salt.",
+        "Add the egg mixture and melted butter to the dry ingredients and whisk just until blended. Lumps are fine and overmixing makes it tough.",
+        "Spread the batter in the pan and bake 25 to 30 minutes, until the top is set and golden.",
+        "Cool in the pan 10 to 15 minutes, then cut into squares and serve warm."
+      ]
+    }
+  ],
+  "notes": [
+    "A 9-inch cast iron skillet also works but may bake a little faster, so watch it.",
+    "Freeze airtight up to 3 months. Warm wrapped in foil at 350 F, and avoid overheating or it toughens.",
+    "Jalapenos, cheese, fresh herbs, corn kernels or bacon are good add-ins."
+  ],
+  "added": "2026-12-15"
+}

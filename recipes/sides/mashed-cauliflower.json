@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "mashed-cauliflower",
+  "title": "Mashed Cauliflower",
+  "category": "sides",
+  "source": {
+    "name": "Wholesome Yum",
+    "url": "https://www.wholesomeyum.com/keto-mashed-cauliflower-recipe/"
+  },
+  "author": "Maya Krampf",
+  "description": "Smooth, garlicky cauliflower mash made creamy with butter and a little cream cheese. A low carb stand-in for mashed potatoes.",
+  "yield": "about 2 cups",
+  "servings": 4,
+  "time": {
+    "prep": 5,
+    "cook": 10,
+    "total": 15
+  },
+  "tags": [
+    "cauliflower",
+    "low carb",
+    "keto",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 large cauliflower head, about 6 cups florets, most stems removed",
+        "1 tsp olive oil",
+        "2 cloves garlic, minced",
+        "2 tbsp unsalted butter, cut into chunks",
+        "2 tbsp cream cheese, cut into chunks",
+        "3/4 tsp sea salt, to taste",
+        "Chives, optional garnish"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "Cook the cauliflower (pick one)",
+      "items": [
+        "Microwave: put the florets in a large bowl with 1/2 cup water, cover, and microwave 10 to 15 minutes until very soft. Drain and pat dry.",
+        "Steam: steam the florets in a basket over simmering water, covered, 10 to 15 minutes until very soft."
+      ]
+    },
+    {
+      "name": "Make the mash",
+      "items": [
+        "Heat the olive oil in a small skillet over medium heat and saute the garlic about 1 minute, until fragrant.",
+        "Put the cauliflower, garlic, butter, cream cheese and salt in a food processor. Puree 1 to 2 minutes until completely smooth.",
+        "Adjust the salt and garnish with chives. Drizzle with melted butter if you like."
+      ]
+    }
+  ],
+  "notes": [
+    "Dry the cooked cauliflower well and remove the thick stalk for the smoothest mash.",
+    "Refrigerate 3 to 4 days. Reheat in the microwave, on low heat on the stove, or in a 350 F oven.",
+    "Freezes up to 3 to 4 months, flat in bags. Thaw in the fridge overnight.",
+    "Frozen florets work, but dry them well after cooking."
+  ],
+  "added": "2026-12-15"
+}

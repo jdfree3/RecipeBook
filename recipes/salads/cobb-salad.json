@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "cobb-salad",
+  "title": "Cobb Salad",
+  "category": "salads",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/cobb-salad.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Chopped romaine topped with seared chicken, crisp bacon, egg, avocado and blue cheese in a shallot vinaigrette.",
+  "yield": "6 to 8 servings",
+  "time": {
+    "prep": 25,
+    "cook": 15,
+    "total": 40
+  },
+  "tags": [
+    "cobb",
+    "chicken",
+    "bacon",
+    "main salad"
+  ],
+  "ingredients": [
+    {
+      "name": "For the vinaigrette",
+      "items": [
+        "2 tablespoons finely chopped shallots, from 1 medium shallot",
+        "1/4 cup red wine vinegar",
+        "1/2 cup vegetable oil",
+        "1 tablespoon Dijon mustard",
+        "3/4 teaspoon salt",
+        "1/2 teaspoon freshly ground black pepper",
+        "3/4 teaspoon sugar"
+      ]
+    },
+    {
+      "name": "For the salad",
+      "items": [
+        "6 slices thick-cut bacon, cut into 1/2-in pieces",
+        "1 pound chicken tenderloins, or boneless skinless chicken breasts, cut into 3/4-in pieces",
+        "1/2 teaspoon salt",
+        "3 romaine hearts, from one 22-oz bag, roughly chopped",
+        "1 pint grape tomatoes, halved if desired",
+        "4 hard-boiled eggs, diced",
+        "2 avocados, pitted and diced",
+        "1/2 cup crumbled blue cheese, optional"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Shake the shallot, vinegar, oil, mustard, salt, pepper and sugar hard in a jar with a tight lid until emulsified, or whisk in a bowl.",
+        "Cook the bacon in a medium nonstick skillet over medium heat, stirring now and then, 6 to 8 minutes, until crisp. Move it to a paper towel and leave the fat in the pan.",
+        "Salt the chicken and cook it in the bacon fat in a single layer over medium heat, stirring often, 3 to 5 minutes, until cooked through. Let it cool on a plate.",
+        "Toss the romaine, chicken and tomatoes in a large bowl with about three quarters of the dressing. Add more to taste, adjust the seasoning, and arrange on a platter.",
+        "Top with the eggs, avocado, blue cheese and bacon. Serve with a pepper mill."
+      ]
+    }
+  ],
+  "notes": [
+    "The vinaigrette keeps 2 days in the fridge.",
+    "Chicken and bacon can be made ahead. Bring them to room temperature before using.",
+    "Avocado oil can replace the vegetable oil.",
+    "Cheddar works if you do not like blue cheese, or leave it out."
+  ],
+  "added": "2026-12-15"
+}

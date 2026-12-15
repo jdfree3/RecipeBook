@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "best-hummus",
+  "title": "Best Hummus",
+  "category": "snacks",
+  "source": {
+    "name": "Cookie and Kate",
+    "url": "https://cookieandkate.com/best-hummus-recipe/"
+  },
+  "author": "Kathryne Taylor",
+  "description": "Very smooth hummus made by simmering chickpeas with baking soda and whipping the tahini with ice water.",
+  "yield": "about 2 cups",
+  "servings": 8,
+  "time": {
+    "prep": 20,
+    "cook": 20,
+    "total": 40
+  },
+  "tags": [
+    "hummus",
+    "chickpeas",
+    "dip",
+    "vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 can (15 ounces) chickpeas, rinsed and drained, or 1 1/2 cups cooked chickpeas",
+        "1/2 teaspoon baking soda, for canned chickpeas",
+        "1/4 cup lemon juice (about 1 1/2 to 2 lemons), more to taste",
+        "1 medium to large garlic clove, roughly chopped",
+        "1/2 teaspoon fine sea salt, to taste",
+        "1/2 cup tahini",
+        "2 to 4 tablespoons ice water, more as needed",
+        "1/2 teaspoon ground cumin",
+        "1 tablespoon extra-virgin olive oil",
+        "Optional garnishes: olive oil, sumac or paprika, chopped parsley"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Boil the chickpeas with the baking soda in plenty of water about 20 minutes, until very soft and the skins loosen. Drain and rinse under cool water about 30 seconds.",
+        "In a food processor or blender, process the lemon juice, garlic and salt until the garlic is finely minced. Let it rest at least 10 minutes so the garlic mellows.",
+        "Add the tahini and blend until thick and creamy, scraping the sides.",
+        "With the machine running, drizzle in 2 tablespoons ice water. Scrape down and blend until smooth and pale.",
+        "Add the cumin and chickpeas. Blend, drizzling in the olive oil, about 2 minutes until very smooth. Add ice water by the tablespoon if needed.",
+        "Taste and adjust the salt and lemon. Spread in a bowl, swirl the top and add garnishes."
+      ]
+    }
+  ],
+  "notes": [
+    "Refrigerate covered up to 1 week.",
+    "Dried chickpeas: simmer 5 oz (3/4 cup) with 1/2 tsp baking soda about 1 to 1 1/4 hours until very mushy, then rinse and start at the second step.",
+    "Tahini quality varies a lot. Stir it well and do not cut back on it."
+  ],
+  "added": "2026-12-15"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "classic-tomato-soup",
+  "title": "Classic Tomato Soup",
+  "category": "soups",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/classic-tomato-soup.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Cream-free tomato soup thickened with a little flour and finished with butter, made from canned tomatoes.",
+  "servings": 10,
+  "time": {
+    "prep": 15,
+    "cook": 45,
+    "total": 60
+  },
+  "tags": [
+    "tomato",
+    "soup",
+    "pantry",
+    "big batch"
+  ],
+  "ingredients": [
+    {
+      "name": "For the soup",
+      "items": [
+        "4 tbsp extra-virgin olive oil",
+        "5 tbsp unsalted butter, divided (2 tbsp now, 3 tbsp at the end)",
+        "3 medium yellow onions, chopped (about 3 1/2 cups)",
+        "3 large garlic cloves, minced",
+        "1/4 cup all-purpose flour",
+        "6 cups chicken broth",
+        "2 (28-oz) cans whole peeled tomatoes",
+        "2 tbsp sugar",
+        "1/2 tsp dried thyme",
+        "1 1/4 tsp salt",
+        "1/2 tsp black pepper"
+      ]
+    },
+    {
+      "name": "For serving, optional",
+      "items": [
+        "Fresh chopped basil",
+        "Croutons",
+        "Freshly grated Parmigiano-Reggiano"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oil and 2 tbsp of the butter in a large pot over medium-low heat. Cook the onions until soft and translucent but not browned.",
+        "Add the garlic and cook a few minutes more without letting it burn. Stir in the flour and cook 1 to 2 minutes.",
+        "Add the broth, tomatoes, sugar, thyme, salt and pepper. Bring to a simmer over medium-high heat, stirring so the flour does not stick.",
+        "Lower the heat, cover and simmer about 40 minutes.",
+        "Puree until smooth with an immersion blender, or cool slightly and blend in batches with the lid vented. Adjust the salt and pepper.",
+        "Stir in the remaining 3 tbsp butter. Ladle into bowls and garnish."
+      ]
+    }
+  ],
+  "notes": [
+    "Use a stainless steel, enameled or glass pot. Uncoated aluminum, copper or cast iron can give a metallic taste.",
+    "For a chunkier soup, puree only part of it or skip blending.",
+    "Refrigerate up to 4 days or freeze up to 3 months.",
+    "Pairs well with a grilled cheese sandwich."
+  ],
+  "added": "2026-12-15"
+}

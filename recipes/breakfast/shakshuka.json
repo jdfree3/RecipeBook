@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "shakshuka",
+  "title": "Shakshuka",
+  "category": "breakfast",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/shakshuka-recipe"
+  },
+  "author": "Jeanine Donofrio",
+  "description": "Eggs poached in a cumin and paprika spiced tomato and red pepper sauce, served straight from the skillet with pita.",
+  "servings": 4,
+  "time": {
+    "prep": 10,
+    "cook": 25,
+    "total": 35
+  },
+  "tags": [
+    "eggs",
+    "tomato",
+    "one pan",
+    "vegetarian"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 tbsp extra-virgin olive oil",
+        "1 small white onion, diced",
+        "1 red bell pepper, stemmed, seeded and diced",
+        "3 garlic cloves, minced",
+        "1 tsp ground cumin",
+        "1/2 tsp paprika",
+        "Pinch of cayenne, optional",
+        "1 (28 oz) can fire-roasted crushed tomatoes",
+        "1/2 tsp sea salt, plus more to taste",
+        "Freshly ground black pepper",
+        "6 large eggs",
+        "1/4 cup fresh parsley or cilantro leaves",
+        "1/4 cup crumbled feta",
+        "Pita, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Warm the oil in a large skillet with a lid over medium heat. Cook the onion and bell pepper 5 to 8 minutes, until soft.",
+        "Stir in the garlic, cumin, paprika and cayenne. Cook about 30 seconds, until fragrant.",
+        "Add the tomatoes, salt and several grinds of pepper. Simmer on low about 15 minutes, stirring often, until thickened.",
+        "Make 6 wells in the sauce and crack an egg into each. Cover and cook 4 to 8 minutes, depending on how runny you like the yolks.",
+        "Taste and adjust the seasoning. Top with the herbs and feta and serve with pita."
+      ]
+    }
+  ],
+  "notes": [
+    "Covering the pan sets the whites while the yolks stay runny. A baking sheet works if the skillet has no lid.",
+    "About 4 cups diced fresh tomatoes can replace the canned ones.",
+    "The sauce keeps well. When reheating it, crack in fresh eggs."
+  ],
+  "added": "2026-12-15"
+}

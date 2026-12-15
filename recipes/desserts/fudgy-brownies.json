@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "fudgy-brownies",
+  "title": "Fudgy Brownies",
+  "category": "desserts",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/best-brownie-recipe.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "Dense, shiny-topped brownies made with melted bar chocolate instead of cocoa powder.",
+  "yield": "24 two-inch brownies",
+  "servings": 24,
+  "time": {
+    "prep": 15,
+    "cook": 45,
+    "total": 60
+  },
+  "tags": [
+    "brownies",
+    "chocolate",
+    "baking"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "1 cup (2 sticks) unsalted butter",
+        "8 oz bittersweet or semisweet chocolate, roughly chopped",
+        "4 large eggs",
+        "1/2 teaspoon salt",
+        "1 cup granulated sugar",
+        "1 cup (packed) dark brown sugar",
+        "2 teaspoons vanilla extract",
+        "1 cup all-purpose flour, spooned into measuring cup and leveled-off"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Heat the oven to 350 F with a rack in the middle. Line a 9 x 13-inch pan with parchment, leaving an overhang, and grease it.",
+        "Microwave the butter until bubbling. Add the chopped chocolate and whisk until melted, microwaving about 20 seconds more if needed. A bowl over simmering water also works.",
+        "In a large bowl, whisk the eggs. Add the salt, both sugars and vanilla and whisk until smooth with no brown sugar lumps.",
+        "Whisk in the chocolate and butter mixture, then the flour, until uniform.",
+        "Spread the batter in the pan. Bake about 45 minutes, until the top is shiny and crusted and the batter is moderately firm.",
+        "Cool completely in the pan on a rack. Lift out using the parchment, trim the edges and cut into 24 two-inch squares."
+      ]
+    }
+  ],
+  "notes": [
+    "Use chocolate bars, not chips, which contain stabilizers.",
+    "Keep airtight at room temperature up to 4 days, or freeze up to 3 months.",
+    "For an 8 x 8 or 9 x 9 pan, halve the recipe and start checking around 30 minutes. For a glass or ceramic pan, lower the oven to 325 F.",
+    "Nuts or 1 tsp instant espresso powder in the melted chocolate are good additions."
+  ],
+  "added": "2026-12-15"
+}

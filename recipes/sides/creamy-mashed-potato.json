@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "creamy-mashed-potato",
+  "title": "Creamy Mashed Potato",
+  "category": "sides",
+  "source": {
+    "name": "RecipeTin Eats",
+    "url": "https://www.recipetineats.com/mashed-potato/"
+  },
+  "author": "Nagi Maehashi",
+  "description": "Classic mashed potatoes boiled in salted water, then mashed with butter and warm milk.",
+  "servings": 6,
+  "time": {
+    "prep": 10,
+    "cook": 20,
+    "total": 30
+  },
+  "tags": [
+    "potatoes",
+    "mash",
+    "holiday",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "name": "Potatoes",
+      "items": [
+        "1.5 kg / 3 lb potatoes, peeled and cut into 2.5 cm / 1\" cubes (Sebago, Russet or Maris Piper)",
+        "1 tbsp salt, for the cooking water"
+      ]
+    },
+    {
+      "name": "Flavourings",
+      "items": [
+        "60 g / 4 tbsp unsalted butter, chopped",
+        "1/2 cup milk, ideally warmed",
+        "1/2 tsp salt"
+      ]
+    },
+    {
+      "name": "To finish",
+      "items": [
+        "Extra melted butter",
+        "Chopped chives or parsley"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Put the potatoes and the 1 tbsp salt in a large pot and add water to about 4 inches above the potatoes.",
+        "Bring to a boil on high, then cook at a rapid simmer about 15 minutes, until very soft and a fork breaks them apart.",
+        "Drain well, return to the pot and leave about 1 minute, shaking now and then, so the extra water steams off.",
+        "Add the butter, milk and salt and mash well. Add more milk for a looser mash.",
+        "Do not use a blender or food processor. A hand or stand mixer is fine briefly, but stop once creamy because overmixing turns it gluey.",
+        "Move to a serving bowl, swirl the top, drizzle with butter and sprinkle with herbs."
+      ]
+    }
+  ],
+  "notes": [
+    "To keep warm up to 30 minutes, cover tightly and keep near the stove, stirring gently before serving.",
+    "To hold up to 2 hours, set the bowl over a pot of barely simmering water without letting it touch the water.",
+    "Pushing the mash through a sieve gives the smoothest result but is a lot of work.",
+    "Cream cheese, sour cream, cooked garlic or bacon bits are good add-ins."
+  ],
+  "added": "2026-12-15"
+}

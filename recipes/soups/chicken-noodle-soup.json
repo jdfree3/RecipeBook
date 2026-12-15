@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "chicken-noodle-soup",
+  "title": "Chicken Noodle Soup",
+  "category": "soups",
+  "source": {
+    "name": "Once Upon a Chef",
+    "url": "https://www.onceuponachef.com/recipes/chicken-noodle-soup.html"
+  },
+  "author": "Jennifer Segal",
+  "description": "A quick soup built on browned bone-in chicken, with wide egg noodles and fresh dill.",
+  "yield": "4 to 6 servings",
+  "time": {
+    "prep": 15,
+    "cook": 45,
+    "total": 60
+  },
+  "tags": [
+    "chicken",
+    "noodles",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "items": [
+        "2 lb skin-on, bone-in chicken breasts and/or thighs, trimmed of excess skin or fat",
+        "3/4 tsp salt",
+        "1/2 tsp freshly ground black pepper",
+        "1 Tbsp vegetable oil",
+        "8 cups chicken broth, preferably not low-sodium",
+        "1 medium yellow onion, chopped",
+        "2 carrots, peeled and cut into 1/2-inch pieces",
+        "2 celery ribs, cut into 1/4-inch pieces",
+        "4 sprigs fresh thyme",
+        "1 bay leaf",
+        "5 oz (3 cups) wide egg noodles",
+        "2 Tbsp minced fresh dill"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "",
+      "items": [
+        "Season the chicken with the salt and pepper. Heat the oil in a Dutch oven or large pot over medium-high until shimmering.",
+        "Brown the chicken skin side down 4 to 5 minutes, flip, and cook 4 minutes more.",
+        "Add the broth, onion, carrots, celery, thyme and bay leaf. Scrape up the browned bits and bring to a boil.",
+        "Cover, reduce to low and simmer until the chicken is cooked through: about 15 to 17 minutes for breasts, about 20 for thighs.",
+        "Discard the thyme and bay leaf. Lift out the chicken, shred it with two forks, and discard the skin and bones.",
+        "Return the soup to a boil over medium-high heat and add the noodles. Cook uncovered until al dente, following the package time.",
+        "Add the chicken back and warm it a few minutes over medium heat. Season to taste, stir in the dill and serve."
+      ]
+    }
+  ],
+  "notes": [
+    "To make ahead, stop before adding the noodles. Refrigerate up to 3 days or freeze up to 3 months, with the chicken stored separately.",
+    "To reheat, bring the soup to a boil, add noodles and finish the recipe.",
+    "If you will eat it over several meals, cook the noodles separately and add them to each bowl.",
+    "Thighs stay juicier. Breasts work if you do not overcook them."
+  ],
+  "added": "2026-12-15"
+}
